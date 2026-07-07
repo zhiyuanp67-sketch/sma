@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity_wall_drawer_v1: drawer tongue for the L-shaped activity-wall slider with rear keeper plate and M3 nut pocket."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_drawer_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

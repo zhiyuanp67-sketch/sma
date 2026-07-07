@@ -1,0 +1,14 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity wall base v1 with coarse slots, drawer nut carrier, fine screw hole, and SMA clamp ears."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_base_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}
+

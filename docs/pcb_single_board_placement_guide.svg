@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="980" viewBox="0 0 1400 980">
+  <defs>
+    <style>
+      .bg { fill: #101317; }
+      .panel { fill: #171b22; stroke: #c000ff; stroke-width: 4; }
+      .board { fill: #9b1018; stroke: #ff4cff; stroke-width: 5; }
+      .empty { fill: #151920; stroke: #c000ff; stroke-width: 3; stroke-dasharray: 10 8; }
+      .zone { fill: rgba(255, 204, 0, 0.16); stroke: #ffd23f; stroke-width: 3; }
+      .zone2 { fill: rgba(0, 180, 255, 0.14); stroke: #42c8ff; stroke-width: 3; }
+      .zone3 { fill: rgba(60, 255, 130, 0.12); stroke: #62e889; stroke-width: 3; }
+      .comp { fill: #ffd23f; stroke: #fff0a8; stroke-width: 2; }
+      .mos { fill: #ff8a33; stroke: #ffd0ad; stroke-width: 2; }
+      .res { fill: #d9f3ff; stroke: #42c8ff; stroke-width: 2; }
+      .text { font-family: "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #f6f7fb; font-size: 24px; }
+      .small { font-size: 19px; }
+      .tiny { font-size: 16px; }
+      .title { font-size: 36px; font-weight: 700; fill: #ffffff; }
+      .warn { fill: #ff6868; font-weight: 700; }
+      .ok { fill: #62e889; font-weight: 700; }
+      .line { stroke: #42c8ff; stroke-width: 4; fill: none; marker-end: url(#arrow); }
+      .power { stroke: #ffce2e; stroke-width: 6; fill: none; marker-end: url(#arrowYellow); }
+      .gnd { stroke: #62e889; stroke-width: 5; fill: none; marker-end: url(#arrowGreen); }
+    </style>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#42c8ff"/>
+    </marker>
+    <marker id="arrowYellow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ffce2e"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,6 L9,3 z" fill="#62e889"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1400" height="980"/>
+  <text class="title" x="54" y="64">PCB新增器件摆放参考图：先不改师兄核心布局</text>
+
+  <!-- 2x2 panel -->
+  <rect class="empty" x="60" y="100" width="600" height="360" rx="10"/>
+  <rect class="empty" x="680" y="100" width="600" height="360" rx="10"/>
+  <rect class="board" x="60" y="480" width="600" height="360" rx="14"/>
+  <rect class="empty" x="680" y="480" width="600" height="360" rx="10"/>
+
+  <text class="text warn" x="178" y="275">空拼板区</text>
+  <text class="text small warn" x="145" y="312">不要放新增器件</text>
+  <text class="text warn" x="795" y="275">空拼板区</text>
+  <text class="text small warn" x="762" y="312">不要放新增器件</text>
+  <text class="text warn" x="795" y="655">空拼板区</text>
+  <text class="text small warn" x="762" y="692">不要放新增器件</text>
+
+  <!-- existing board blocks -->
+  <rect class="zone" x="92" y="510" width="250" height="120" rx="6"/>
+  <text class="text small" x="112" y="555">原电源 / Q2 / 5-30V</text>
+  <text class="text tiny" x="112" y="585">不要大改，保留师兄布局</text>
+
+  <rect class="zone2" x="350" y="510" width="270" height="135" rx="6"/>
+  <text class="text small" x="382" y="555">ESP32 / 3V3 / ADC</text>
+  <text class="text tiny" x="382" y="585">原核心区域，不挪动</text>
+
+  <rect class="zone3" x="290" y="665" width="310" height="125" rx="6"/>
+  <text class="text small" x="312" y="705">AD8226 + R_SENSE</text>
+  <text class="text tiny" x="312" y="735">电流采样区域，尽量不动</text>
+
+  <!-- placement zones on bottom-left board -->
+  <rect class="zone" x="82" y="805" width="250" height="105" rx="8"/>
+  <text class="text small ok" x="105" y="838">左路SMA驱动</text>
+  <text class="text tiny" x="105" y="865">Q3 + R2 + R10</text>
+  <text class="text tiny" x="105" y="890">靠近 CH1 / R_SENSE_L</text>
+
+  <rect class="zone" x="355" y="805" width="250" height="105" rx="8"/>
+  <text class="text small ok" x="378" y="838">右路SMA驱动</text>
+  <text class="text tiny" x="378" y="865">Q4 + R8 + R11</text>
+  <text class="text tiny" x="378" y="890">靠近 CH2 / R_SENSE_R</text>
+
+  <rect class="zone2" x="475" y="665" width="165" height="145" rx="8"/>
+  <text class="text small ok" x="495" y="700">磁栅尺接口</text>
+  <text class="text tiny" x="495" y="730">J_MSR5000</text>
+  <text class="text tiny" x="495" y="758">A/B/Z分压电阻</text>
+  <text class="text tiny" x="495" y="786">靠板边，远离大电流</text>
+
+  <!-- simplified component symbols -->
+  <rect class="comp" x="118" y="925" width="70" height="32" rx="4"/>
+  <text class="text tiny" x="128" y="947" fill="#111">R2/R10</text>
+  <rect class="mos" x="210" y="920" width="70" height="42" rx="5"/>
+  <text class="text tiny" x="232" y="947" fill="#111">Q3</text>
+
+  <rect class="comp" x="392" y="925" width="70" height="32" rx="4"/>
+  <text class="text tiny" x="402" y="947" fill="#111">R8/R11</text>
+  <rect class="mos" x="485" y="920" width="70" height="42" rx="5"/>
+  <text class="text tiny" x="507" y="947" fill="#111">Q4</text>
+
+  <rect class="comp" x="515" y="612" width="92" height="36" rx="4"/>
+  <text class="text tiny" x="528" y="636" fill="#111">J_MSR5000</text>
+  <rect class="res" x="505" y="820" width="120" height="32" rx="4"/>
+  <text class="text tiny" x="516" y="842" fill="#111">10k/20k分压</text>
+
+  <!-- arrows and notes -->
+  <path class="power" d="M225 805 C250 760, 305 735, 330 705"/>
+  <path class="power" d="M500 805 C505 760, 490 730, 470 705"/>
+  <text class="text small" x="735" y="540">SMA大电流路径要短：</text>
+  <text class="text small" x="735" y="575">VCC2 -> SMA接口 -> Q3/Q4 -> R_SENSE -> GND</text>
+  <text class="text tiny" x="735" y="605">所以 Q3/Q4 不要放到右侧空框，也不要离 CH1/CH2 太远。</text>
+
+  <path class="line" d="M640 735 C760 700, 825 665, 910 630"/>
+  <text class="text small" x="735" y="675">磁栅尺 A/B/Z 是弱信号：</text>
+  <text class="text small" x="735" y="710">接口靠板边，分压电阻靠接口，走线远离SMA加热线。</text>
+
+  <text class="text" x="80" y="875" opacity="0.001"> </text>
+  <text class="text small" x="60" y="930">当前操作顺序：1. 先把新增器件全部放进左下角真实板内  2. 再布SMA大电流  3. 最后布磁栅尺信号</text>
+</svg>

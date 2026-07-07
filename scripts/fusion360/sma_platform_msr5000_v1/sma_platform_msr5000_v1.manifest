@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate SMA antagonistic platform v1 with central base, vertical VR1-50-13Z rail seats, moving slider reference body, magnetic strip reference, and MSR5000 read-head fixed mount."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "sma_platform_msr5000_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

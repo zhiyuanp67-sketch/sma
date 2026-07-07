@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1050" viewBox="0 0 1600 1050">
+  <defs>
+    <style>
+      .title { font: 700 34px Arial, "Microsoft YaHei", sans-serif; fill: #1f2937; }
+      .h { font: 700 24px Arial, "Microsoft YaHei", sans-serif; fill: #111827; }
+      .txt { font: 18px Arial, "Microsoft YaHei", sans-serif; fill: #1f2937; }
+      .small { font: 15px Arial, "Microsoft YaHei", sans-serif; fill: #374151; }
+      .dim { font: 15px Arial, "Microsoft YaHei", sans-serif; fill: #4b5563; }
+      .axis { stroke: #ef4444; stroke-width: 2; marker-end: url(#arrowRed); }
+      .axisY { stroke: #22c55e; stroke-width: 2; marker-end: url(#arrowGreen); }
+      .axisZ { stroke: #3b82f6; stroke-width: 2; marker-end: url(#arrowBlue); }
+      .base { fill: #e5e7eb; stroke: #374151; stroke-width: 3; }
+      .platform { fill: #cbd5e1; stroke: #334155; stroke-width: 3; }
+      .rail { fill: #64748b; stroke: #0f172a; stroke-width: 2; }
+      .slider { fill: #93c5fd; fill-opacity: .75; stroke: #1d4ed8; stroke-width: 3; }
+      .envelope { fill: #bfdbfe; fill-opacity: .22; stroke: #2563eb; stroke-width: 2; stroke-dasharray: 10 8; }
+      .sma { stroke: #dc2626; stroke-width: 4; stroke-dasharray: 14 8; }
+      .mag { fill: #f59e0b; stroke: #b45309; stroke-width: 2; }
+      .reader { fill: #fde68a; stroke: #92400e; stroke-width: 3; }
+      .wall { fill: #d1d5db; stroke: #374151; stroke-width: 3; }
+      .keepout { fill: #fee2e2; fill-opacity: .45; stroke: #dc2626; stroke-width: 2; stroke-dasharray: 8 6; }
+      .wire { fill: #dcfce7; fill-opacity: .6; stroke: #15803d; stroke-width: 2; stroke-dasharray: 8 6; }
+      .note { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 2; rx: 12; }
+    </style>
+    <marker id="arrowRed" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#ef4444"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#22c55e"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0,0 L0,6 L9,3 z" fill="#3b82f6"/>
+    </marker>
+  </defs>
+
+  <rect width="1600" height="1050" fill="#ffffff"/>
+  <text x="70" y="62" class="title">拮抗式 SMA 平台下一版装配基准图 v1</text>
+  <text x="70" y="96" class="txt">设计顺序：导轨运动包络 → 滑块/SMA受力线 → 活动墙粗调/精调 → 磁栅尺读数头 → 导线固定</text>
+
+  <!-- Top view -->
+  <text x="80" y="155" class="h">A. 俯视装配基准</text>
+  <rect x="210" y="210" width="780" height="300" class="base"/>
+  <rect x="310" y="275" width="580" height="170" class="platform"/>
+  <text x="515" y="255" class="txt">central_base 固定模块</text>
+  <text x="515" y="470" class="small">导轨平台：先保证 VR1-50 运动空间，不被 SMA 固定件侵入</text>
+
+  <rect x="445" y="325" width="300" height="22" class="rail"/>
+  <rect x="445" y="373" width="300" height="22" class="rail"/>
+  <text x="760" y="342" class="small">内侧固定导轨</text>
+  <text x="760" y="392" class="small">内侧固定导轨</text>
+
+  <rect x="405" y="288" width="380" height="145" class="envelope"/>
+  <rect x="510" y="306" width="170" height="110" class="slider"/>
+  <text x="532" y="366" class="txt">运动滑块包络</text>
+  <text x="420" y="276" class="dim">滑块全行程/最大外形先画出来，其他结构避让</text>
+
+  <line x1="180" y1="360" x2="1040" y2="360" class="sma"/>
+  <text x="108" y="350" class="txt" fill="#dc2626">左 SMA</text>
+  <text x="1038" y="350" class="txt" fill="#dc2626">右 SMA</text>
+  <text x="520" y="538" class="txt">SMA 受力线：优先穿过滑块质心附近，左右高度一致</text>
+
+  <rect x="505" y="430" width="190" height="16" class="mag"/>
+  <text x="704" y="444" class="small">磁条贴滑块</text>
+  <rect x="520" y="535" width="160" height="52" class="reader"/>
+  <text x="535" y="568" class="small">MSR5000 读数头固定座</text>
+  <line x1="600" y1="446" x2="600" y2="535" stroke="#92400e" stroke-width="2" stroke-dasharray="6 6"/>
+  <text x="615" y="504" class="dim">间隙 0.1-1.0 mm 可调</text>
+
+  <rect x="150" y="250" width="60" height="220" class="wall"/>
+  <rect x="990" y="250" width="60" height="220" class="wall"/>
+  <text x="105" y="232" class="txt">左活动墙</text>
+  <text x="990" y="232" class="txt">右活动墙</text>
+
+  <rect x="870" y="520" width="250" height="60" class="wire"/>
+  <text x="885" y="557" class="small">加热导线/漆包线走线区：远离磁条和读数头</text>
+
+  <!-- Side view -->
+  <text x="80" y="670" class="h">B. 侧视高度基准</text>
+  <rect x="210" y="850" width="780" height="55" class="base"/>
+  <rect x="310" y="760" width="580" height="90" class="platform"/>
+  <rect x="445" y="712" width="300" height="48" class="rail"/>
+  <rect x="500" y="660" width="190" height="52" class="slider"/>
+  <line x1="180" y1="682" x2="1040" y2="682" class="sma"/>
+  <text x="1060" y="686" class="txt" fill="#dc2626">SMA中心高度：约 Z=26 mm</text>
+  <rect x="505" y="642" width="190" height="12" class="mag"/>
+  <rect x="520" y="586" width="160" height="46" class="reader"/>
+  <text x="706" y="620" class="small">读数头外加支架固定在底座，不随滑块运动</text>
+  <rect x="405" y="642" width="380" height="105" class="envelope"/>
+  <text x="795" y="720" class="dim">导轨+滑块运动包络</text>
+  <line x1="210" y1="905" x2="210" y2="575" class="axisZ"/>
+  <text x="222" y="590" class="txt">Z</text>
+  <line x1="210" y1="905" x2="1080" y2="905" class="axis"/>
+  <text x="1092" y="910" class="txt">X</text>
+
+  <!-- Problem-solution table -->
+  <text x="1160" y="155" class="h">C. 下一版设计原则</text>
+  <rect x="1135" y="185" width="390" height="710" class="note"/>
+  <text x="1160" y="225" class="txt">1 导轨优先</text>
+  <text x="1160" y="252" class="small">先画滑轨和滑块全行程包络，所有孔/支架避让。</text>
+  <text x="1160" y="300" class="txt">2 SMA受力线优先</text>
+  <text x="1160" y="327" class="small">固定孔高度统一，拉力线尽量穿过滑块质心。</text>
+  <text x="1160" y="375" class="txt">3 滑块端轻量化</text>
+  <text x="1160" y="402" class="small">滑块端优先 M2 或小型压片；活动墙端可用 M3。</text>
+  <text x="1160" y="450" class="txt">4 精调机构单独验证</text>
+  <text x="1160" y="477" class="small">长螺母、抽屉、防转槽先做测试件。</text>
+  <text x="1160" y="525" class="txt">5 读数头外加支架</text>
+  <text x="1160" y="552" class="small">MSR5000 支架固定到底座外侧，留间隙微调。</text>
+  <text x="1160" y="600" class="txt">6 导线独立走线</text>
+  <text x="1160" y="627" class="small">漆包线/加热线避开磁条、读数头和导轨。</text>
+  <text x="1160" y="675" class="txt">7 拼接螺母防转</text>
+  <text x="1160" y="702" class="small">M4螺母槽允许横向微调，但不允许旋转。</text>
+  <text x="1160" y="750" class="txt">8 论文图输出</text>
+  <text x="1160" y="777" class="small">此图用 SVG 矢量格式，可直接导入 Word/AI/PPT。</text>
+
+  <!-- Legend -->
+  <rect x="80" y="950" width="22" height="14" class="rail"/><text x="112" y="963" class="small">导轨</text>
+  <rect x="180" y="950" width="22" height="14" class="slider"/><text x="212" y="963" class="small">滑块</text>
+  <line x1="290" y1="957" x2="340" y2="957" class="sma"/><text x="350" y="963" class="small">SMA受力线</text>
+  <rect x="470" y="950" width="32" height="14" class="mag"/><text x="512" y="963" class="small">磁条</text>
+  <rect x="590" y="950" width="32" height="14" class="reader"/><text x="632" y="963" class="small">读数头支架</text>
+  <rect x="760" y="950" width="32" height="14" class="wire"/><text x="802" y="963" class="small">导线区</text>
+</svg>

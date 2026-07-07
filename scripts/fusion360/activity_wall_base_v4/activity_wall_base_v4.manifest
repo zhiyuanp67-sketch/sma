@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity_wall_base_v4: 120 mm activity wall base only with upper splice step, M4 holes, M3 coarse slots, nut rails, windows, and chamfers."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_base_v4",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

@@ -1,0 +1,2971 @@
+---PAGE 1---
+ESP32-PICO ༢ਙ
+඀ ϱЧ v1.2
+2.4 GHz Wi-Fi + ড࿩ ® +ྉோ (SiP)
+ልଽ
+Їওğ
+ESP32-PICO-V3
+ESP32-PICO-V3-02
+ESP32-PICO-D4 –࠹NRND)
+www.espressif .com
+
+---PAGE 2---
+ඍ
+ESP32-PICOႿ ESP32 ྉோል (SiP) Ӂ௖bESP32-PICO ༢ਙӁ௖Їও ESP32-PICO-D4a
+ESP32-PICO-V3aESP32-PICO-V3-02oESP32-PICOb
+ESP32-PICO֥Wi-Fi 802.11b/g/naড࿩ ® v4.2 BR/EDRିbESP32-PICOࣖࡼ
+ಸaSPI flash/PSRAMaRFልଽbESP32-PICOࣅࠒ
+ఖ
+ః෰ IoT ഡСb
+ESP32-PICO૫ಯթᄝҵၳbі1 ਙԛਔᆃུ
+b
+֥ࣸࢠESP32-PICOࢫ13 థ၍ᆷଲb
+і 1: ESP32-PICOҵၳ
+૫ࢫ
+ྉோϱЧࢫ1 ESP32-PICOб
+ልଽ flash/PSRAMࢫ1 ESP32-PICOб
+ЇልაԄժࢫ9ል
+҃अࢫ2.1 ESP32-PICO-D4, 2.2 ESP32-PICO-V3/ESP32-PICO-V3-02
+ಸࢫ2.4 ESP32-PICOಸྟ
+ჰ৘๭ࢫ7 ჰ৘๭
+ຓഡჰ৘๭ࢫ8ჰ৘๭
+ିॶ๭
+ିॿ๭ೂ༯๭෮ൕb
+࠯2
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 3---
+Core and memory 
+ROM 
+Cryptographic hardware 
+acceleration 
+AES 
+SHA RSA 
+RTC 
+ULP 
+coprocessor 
+Recovery 
+memory PMU 
+Bluetooth 
+link 
+controller 
+Bluetooth 
+baseband 
+Wi-Fi MAC Wi-Fi 
+baseband 
+SPI 
+2 x Xtensa ® 32-bit LX6 
+Microprocessors  
+RF 
+receive 
+RF 
+transmit 
+Switch 
+Balun 
+I2C 
+I2S 
+SDIO 
+UART 
+TWAI ®
+Ethernet 
+RMT 
+PWM 
+Touch sensor 
+DAC 
+ADC 
+Clock 
+generator 
+RNG SRAM 
+In-Package 
+Flash or PSRAM 
+Timers 
+Components integrated in ESP32-PICO 
+Crystal Filter 
+capacitors 
+RF matching 
+links 
+๭ 1: ESP32-PICOିॿ๭
+࠯3
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 4---
+หྟ
+CPUோഈթԥఖ
+• Xtensa® 32-bit LX6ԩ৘ఖđᇶ௔ 240 MHz
+• 448 KB ROM
+• 520 KB SRAM
+• 16 KB RTC SRAM
+Wi-Fi
+• ᆦӻ IEEE 802.11b/g/n ླྀၰ
+• ᆦӻ 1T1Rղ 150 Mbps
+•ކTX/RX A-MPDU, RX A-MSDU)
+• 0.4 µsۯࡗ޹
+•ຶğ2412 ~ 2484 MHz
+ড࿩
+• ড࿩ v4.2Ԯ๤ড࿩ (BR/EDR)ބ
+ড࿩ (Bluetooth LE)
+• ᆦӻѓሙ Class-1aclass-2ބclass-3
+• ሱൡႋ๋௔ (AFH)
+• CVSDބSBCم
+ຓഡ
+• ESP32-PICO-D4ղ 34۱GPIO
+– 5ቔູ strapping࢖ܵ
+–6ልଽ flash
+– 6࢖ܵ
+•ESP32-PICO-V3ղ 31۱GPIO
+– 5ቔູ strapping࢖ܵ
+–2ልଽ flash
+– 6࢖ܵ
+•ESP32-PICO-V3-02ղ 31۱GPIO
+– 5ቔູ strapping࢖ܵ
+–4ልଽ flashބPSRAM
+– 6࢖ܵ
+•SD/SDIO/MMC॥ᇅఖaUARTaSPIaSDIO/
+SPI॥ᇅఖaI2CaLED PWMࠏ׈PWMa
+I2Sఖa
+ADCaDACaEthernet MACaTWAI®ಸ ISO
+11898-1ࠧCANٓܿ2.0Ď
+ልଽ FlashބPSRAM
+• ESP32-PICO-D4ğ4 MB flash
+• ESP32-PICO-V3ğ4 MB flash
+• ESP32-PICO-V3-02ğ8 MB flash a2 MB PSRAM
+ࡱ
+•࿢/࿢ğ3.0 ~ 3.6 V
+•ຶğ ⚶40 ~ 85 °C
+ඪૼğ
+བྷ༥ྐ༏౨ҕॉ uESP32඀v >ࢫି૭ඍb
+࠯4
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 5---
+ႋႨ
+ྉோ ESP32-PICO ህູ໾৳ຩ (IoT)đႋႨਵთЇওğ
+•ं
+•߄׮
+•ࡲ
+•ሰӁ௖
+•୪ြ
+• POSࠏ
+•ఖದ
+• ၻ௔ഡС
+•ݻۿ֮IoTཌఖ
+•ݻۿ֮IoT੣ఖ
+• ജཞ๨൪௔ੀԮൻ
+• ეၻ്љ
+• ๭ཞ്љ
+• SDIO Wi-Fi + ড࿩ຩव
+࠯5
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 6---
+ଢ੣
+ඪૼğ
+ğ
+https://espressif.com/sites/default/files/documentation/esp32-pico_series_cn.pdf
+ଢ੣
+ඍ 2
+ିॿ๭ 2
+หྟ 4
+ႋႨ 5
+1 ESP32-PICOб 11
+1.1ᄵ 11
+1.2б 11
+2࢖ܵ12
+2.1 ESP32-PICO-D4 12
+2.1.1҃अ 12
+2.1.2ඍ 13
+2.1.3 ESP32-PICO-D4 ა Flash/PSRAM༢ 16
+2.2 ESP32-PICO-V3/ESP32-PICO-V3-02 17
+2.2.1҃अ 17
+2.2.2ඍ 18
+2.2.3 ESP32-PICO-V3/ESP32-PICO-V3-02 ა Flash/PSRAM༢ 21
+2.3ି଀ӫ൤ၬ 21
+2.4 ESP32-PICOಸྟ 21
+3஥ᇂཛ 23
+3.1ଆൔ॥ᇅ 24
+3.2 ଽᇂ LDO (VDD_SDIO)࿢॥ᇅ 25
+3.3 U0TXD յႆ॥ᇅ 26
+3.4 SDIOൻೆൻԛൈ྽॥ᇅ 26
+3.5 JT AGჷ॥ᇅ 26
+4 ຓഡ 27
+4.1ඍ 27
+4.2 ඔሳຓഡ 27
+4.2.1 ๙Ⴈൻೆ/१ (GPIO) 27
+4.2.2१ (SPI) 27
+4.2.3ఖ (UART) 28
+4.2.4 I2C१ 28
+4.2.5 I2S१ 29
+࠯6
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 7---
+ଢ੣
+4.2.6ຓဪ॥ 29
+4.2.7ඔ॥ᇅఖ (PCNT) 30
+4.2.8 LED PWM ॥ᇅఖ 30
+4.2.9ᇅఖ (MCPWM) 31
+4.2.10 SD/SDIO/MMC॥ᇅఖ 31
+4.2.11 SDIO/SPI॥ᇅఖ 32
+4.2.12१ 33
+4.2.13 ၛ෾ຩ MAC१ 33
+4.3 ଆ୅ຓഡ 34
+4.3.1 ଆ/ఖ (ADC) 34
+4.3.2 ඔ/ఖ (DAC) 35
+4.3.3ఖ 35
+5గหྟ 36
+5.1ᆴ 36
+5.2ࡱ36
+5.3గหྟ (3.3 V , 25 °C) 37
+5.4หྟ 38
+5.4.1 Activeݻۿ֥38
+5.4.2ݻۿ֥38
+6 ഝ௔หྟ 39
+6.1 Wi-Fi ഝ௔ (2.4 GHz) 39
+6.1.1 Wi-Fiഝఖ (TX) หྟ 39
+6.1.2 Wi-Fi൬ఖ (RX) หྟ 40
+6.2 ড࿩ഝ௔ 41
+6.2.1൬ఖ -Ԥඔऌੱ (BR) 41
+6.2.2ഝఖ -Ԥඔऌੱ (BR) 42
+6.2.3൬ఖ - ᄹ఼ඔऌੱ (EDR) 42
+6.2.4ഝఖ - ᄹ఼ඔऌੱ (EDR) 43
+6.3ড࿩ഝ௔ 44
+6.3.1ഝఖ (TX) หྟ 44
+6.3.2൬ఖ (RX) หྟ 44
+7 ჰ৘๭ 46
+8ჰ৘๭ 50
+9ል 54
+10 PCBል๭ྙ 57
+11 ESP32-PICO PCB ଆϱ 58
+12׮58
+࠯7
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 8---
+ଢ੣
+13 థ၍ᆷଲ 59
+13.1 Ֆ ESP32-PICO-D4֞ESP32-PICO-V3 59
+13.2 Ֆ ESP32-PICO-V3֞ESP32-PICO-V3-02 59
+13.3ࢲ59
+ሧჷ 60
+৥ൎ 61
+࠯8
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 9---
+۬
+۬
+1 ESP32-PICOҵၳ 2
+1 ESP32-PICOб 11
+2 ESP32-PICO-D4ඍ 13
+3 ESP32-PICO-D4 ა Flash/PSRAM༢ 16
+4 ESP32-PICO-V3/ESP32-PICO-V3-02ඍ 18
+5 ESP32-PICO-V3/ESP32-PICO-V3-02 ა Flash/PSRAM༢ 21
+6ି଀ӫ൤ၬ 21
+7 ESP32-PICOಸྟ 22
+8 Strappingଏಪ஥ᇂ 23
+9 Strappingൈ྽ҕඔඪૼ 24
+10ଆൔ॥ᇅ 24
+11 U0TXD յႆ॥ᇅ 26
+12 SDIOൻೆൻԛൈ྽॥ᇅ 26
+13 ADC หྟ 34
+14 ADCݔࢲ34
+15 ESP32ۋGPIO 35
+16ᆴ 36
+17ࡱ36
+18గหྟ (3.3 V , 25 °C) 37
+19 Active ଆൔ༯ Wi-Fi (2.4 GHz)หྟ 38
+20ݻۿ֥38
+21 Wi-Fi۬ܿ39
+22ބEVMކژ802.11ੱ 39
+23ഝ EVM ҩ൫1 39
+24؇40
+25௜ 41
+26ၝᇅ 41
+27൬ఖหྟ -Ԥඔऌੱ (BR) 41
+28ഝఖหྟ -Ԥඔऌੱ (BR) 42
+29൬ఖหྟ - ᄹ఼ඔऌੱ (EDR) 42
+30ഝఖหྟ - ᄹ఼ඔऌੱ (EDR) 43
+31۬ܿ44
+32ড࿩ -ഝఖหྟ 44
+33ড࿩ -൬ఖหྟ 44
+࠯9
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 10---
+Ҭ๭
+Ҭ๭
+1 ESP32-PICOିॿ๭ 3
+2 ESP32-PICOᄵ 11
+3 ESP32-PICO-D4൪๭Ď 12
+4 ESP32-PICO-V3/ESP32-PICO-V3-02൪๭Ď 17
+5 Strappingൈ྽ҕඔ๭ 24
+6ੀӱ 25
+7 ESP32-PICO-D4 ჰ৘๭ 47
+8 ESP32-PICO-V3 ჰ৘๭ 48
+9 ESP32-PICO-V3-02 ჰ৘๭ 49
+10 ESP32-PICO-D4ჰ৘๭ 50
+11 ESP32-PICO-V3ჰ৘๭ 51
+12 ESP32-PICO-V3-02ჰ৘๭ 52
+13 ESP32-PICO-D4ል 54
+14 ESP32-PICO-V3ል 55
+15 ESP32-PICO-V3-02ል 56
+16 ESP32-PICO PCBል๭ྙ 57
+17 ESP32-PICO PCB ଆϱ 58
+࠯10
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 11---
+1 ESP32-PICOб
+1 ESP32-PICOб
+1. 1ᄵ
+ESP32 PICO 
+ D4/V3/V3-02 
+/gid5934/gid4550/gid5422/gid1692 
+PICO /gid2291/gid1897 
+SiP /gid5422/gid1692 
+๭ 2: ESP32-PICOᄵ
+1.2б
+і 1: ESP32-PICOб
+ս઒ ྉோϱЧ1ልଽ Flash5ልଽ PSRAM Ӂ௖Ԅժ (mm)
+ESP32-PICO-D4 (NRND) v1.0/v1.12 4 MB (Quad SPI) — 7 .0× 7 .0× 0.94
+ESP32-PICO-V3 v3.0/v3.13, 4 4 MB (Quad SPI) — 7 .0× 7 .0× 0.94
+ESP32-PICO-V3-02 v3.0/v3.13, 4 8 MB (Quad SPI) 2 MB (Quad SPI) 7 .0 x 7 .0 x 1.11
+1 ESP32࡮uESP32 ༢ਙྉோा༂іvb
+2 ESP32-PICO-D4ྉோϱЧႮ v1.0ູ v1.1࡮PCN20220901b
+3 ESP32-PICO-V3ބESP32-PICO-V3-02ྉோϱЧႮ v3.0ູ v3.1࡮PCN20220901b
+4 ྉோϱЧ v3.0౨ҕॉ uESP32 ྉோϱЧ v3.0 ൐Ⴈᆷଲvb
+5 Flash ᆦӻğ
+- ᇀഒ 10 ຣՑщӱ/҈Ԣᇛ௹
+- ᇀഒ 20ࡗ
+࠯11
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 12---
+2࢖ܵ
+2࢖ܵ
+2. 1 ESP32-PICO-D4
+2. 1. 1҃अ
+IO3212
+IO3511
+10
+9
+8
+7
+6
+5
+4
+3
+2
+1
+IO34
+EN
+SENSOR_VN
+SENSOR_CAPN
+SENSOR_CAPP
+SENSOR_VP
+VDDA3P3
+VDDA3P3
+LNA_IN
+VDDA
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+IO16
+VDD_SDIO
+IO5
+VDD3P3_CPU37
+IO1938
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+IO22
+U0RXD
+U0TXD
+IO21
+XTAL_N_NC
+XTAL_P_NC
+VDDA
+CAP2_NC
+CAP1_NC
+IO2
+24
+IO15
+23
+22
+21
+20
+19
+18
+17
+16
+15
+14
+13
+IO13
+VDD3P3_RTC
+IO12
+IO14
+IO27
+IO26
+IO25
+IO33
+49 GND
+SD2
+SD3
+CMD
+CLK
+SD0
+SD1
+IO4
+IO0
+IO23
+IO18
+VDDA
+IO17
+๭ 3: ESP32-PICO-D4൪๭Ď
+࠯12
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 13---
+2࢖ܵ2. 1.2ඍ
+і 2ඍ ඪૼğ
+1.đऎุೂ༯ğ
+• GPIO –࢖ܵଽᇂഈঘ/ਫ਼b
+• GPIO –ልଽ flash/PSRAMࢫ2.1.3ESP32-PICO-D4 ა Flash/PSRAM༢b
+• GPIO –ିᆭ၂ğ
+– Strapping࢖ܵ– ࢫ3஥ᇂཛb
+– JT AG१ –ିb
+– UART१ –ିb
+2.ିࢫ2.3ି଀ӫ൤ၬb
+3. ো྘ğI/O — ൻೆ/ൻԛĠI — ൻೆb
+і 2: ESP32-PICO-D4ඍ
+଀ӫݼো྘ି
+ଆ୅
+VDDA 1ჷჷ
+LNA_IN 2 I/O ഝ௔ൻೆൻԛ
+VDDA3P3 3ჷჷ
+VDDA3P3 4ჷჷ
+VDD3P3_RTC
+SENSOR_ VP 5 I GPIO36, ADC1_CH0, RTC_GPIO0
+SENSOR_CAPP 6 I GPIO37 , ADC1_CH1, RTC_GPIO1
+SENSOR_CAPN 7 I GPIO38, ADC1_CH2, RTC_GPIO2
+SENSOR_ VN 8 I GPIO39, ADC1_CH3, RTC_GPIO3
+༯်
+࠯13
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 14---
+2࢖ܵі 2 –ഈ်
+଀ӫݼো྘ି
+EN 9 I
+௜ğྉோ൐ିĠ
+оĠ
+ॢb
+IO34 10 I GPIO34, ADC1_CH6, RTC_GPIO4
+IO35 11 I GPIO35, ADC1_CH7 , RTC_GPIO5
+IO32 12 I/O GPIO32, ADC1_CH4, TOUCH9, RTC_GPIO9, 32K_XP č32.768 kHzᆒൻೆĎ
+IO33 13 I/O GPIO33, ADC1_CH5, TOUCH8, RTC_GPIO8, 32K_XN č32.768 kHzᆒൻԛĎ
+IO25 14 I/O GPIO25, DAC_1, ADC2_CH8, RTC_GPIO6, EMAC_RXD0
+IO26 15 I/O GPIO26, DAC_2, ADC2_CH9, RTC_GPIO7 , EMAC_RXD1
+IO27 16 I/O GPIO27 , ADC2_CH7 , TOUCH7 , RTC_GPIO17 , EMAC_RX_DV
+IO14 17 I/O GPIO14, ADC2_CH6, TOUCH6, RTC_GPIO16, HSPICLK, HS2_CLK, SD_CLK, MTMS, EMAC_ TXD2
+IO12 18 I/O GPIO12, ADC2_CH5, TOUCH5, RTC_GPIO15, HSPIQ, HS2_DA T A2,SD_DA T A2, MTDI, EMAC_ TXD3
+VDD3P3_RTC 19ჷ RTC IOჷൻೆ
+IO13 20 I/O GPIO13, ADC2_CH4, TOUCH4, RTC_GPIO14, HSPID, HS2_DA T A3,SD_DA T A3, MTCK, EMAC_RX_ER
+IO15 21 I/O GPIO15, ADC2_CH3, TOUCH3, RTC_GPIO13, HSPICS0, HS2_CMD, SD_CMD, MTDO, EMAC_RXD3
+IO2 22 I/O GPIO2, ADC2_CH2, TOUCH2, RTC_GPIO12, HSPIWP , HS2_DA T A0,SD_DA T A0
+IO0 23 I/O GPIO0, ADC2_CH1, TOUCH1, RTC_GPIO11, CLK_OUT1, EMAC_ TX_CLK
+IO4 24 I/O GPIO4, ADC2_CH0, TOUCH0, RTC_GPIO10, HSPIHD, HS2_DA T A1, SD_DA T A1, EMAC_ TX_ER
+VDD_SDIO
+IO16 25 I/O GPIO16, HS1_DA T A4, U2RXD, EMAC_CLK_OUT
+VDD_SDIO 26ჷჷൻԛ
+IO17 27 I/O GPIO17 , HS1_DA T A5, U2TXD, EMAC_CLK_OUT_180
+SD2 28 I/O GPIO9, SD_DA T A2, SPIHD, HS1_DA T A2, U1RXD
+SD3 29 I/O GPIO10, SD_DA T A3, SPIWP , HS1_DA T A3, U1TXD
+CMD 30 I/O GPIO11, SD_CMD, SPICS0, HS1_CMD, U1RTS
+CLK 31 I/O GPIO6, SD_CLK, SPICLK, HS1_CLK, U1CTS
+SD0 32 I/O GPIO7 , SD_DA T A0, SPIQ, HS1_DA T A0, U2RTS
+༯်
+࠯14
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 15---
+2࢖ܵі 2 –ഈ်
+଀ӫݼো྘ି
+SD1 33 I/O GPIO8, SD_DA T A1, SPID, HS1_DA T A1, U2CTS
+VDD3P3_CPU
+IO5 34 I/O GPIO5, VSPICS0, HS1_DA T A6, EMAC_RX_CLK
+IO18 35 I/O GPIO18, VSPICLK, HS1_DA T A7
+IO23 36 I/O GPIO23, VSPID, HS1_STROBE
+VDD3P3_CPU 37ჷ CPU IOჷൻೆ
+IO19 38 I/O GPIO19, VSPIQ, U0CTS, EMAC_ TXD0
+IO22 39 I/O GPIO22, VSPIWP , U0RTS, EMAC_ TXD1
+U0RXD 40 I/O GPIO3, U0RXD, CLK_OUT2
+U0TXD 41 I/O GPIO1, U0TXD, CLK_OUT3, EMAC_RXD2
+IO21 42 I/O GPIO21, VSPIHD, EMAC_ TX_EN
+ଆ୅
+VDDA 43ჷჷ
+XT AL_N_NC 44 — NCđ౨ҕॉჰ৘๭Ď
+XT AL_P_NC 45 — NCđ౨ҕॉჰ৘๭Ď
+VDDA 46ჷჷ
+CAP2_NC 47 — NCđ౨ҕॉჰ৘๭Ď
+CAP1_NC 48 — NCđ౨ҕॉჰ৘๭Ď
+1 ESP32࡮uESP32 ༢ਙྉோा༂іvb
+2 ESP32-PICO-D4ྉோϱЧႮ v1.0ູ v1.1࡮PCN20220901b
+3 ESP32-PICO-V3ބESP32-PICO-V3-02ྉோϱЧႮ v3.0ູ v3.1࡮PCN20220901b
+4 ྉோϱЧ v3.0౨ҕॉ uESP32 ྉோϱЧ v3.0 ൐Ⴈᆷଲvb
+5 Flash ᆦӻğ
+- ᇀഒ 10 ຣՑщӱ/҈Ԣᇛ௹
+- ᇀഒ 20ࡗ
+࠯15
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 16---
+2࢖ܵ
+2. 1.3 ESP32-PICO-D4 ა Flash/PSRAM༢
+і 3 ਙԛਔ ESP32-PICO-D4 ა flash/PSRAM༢bࢤash/PSRAMႨႿః෰Ⴈ
+๯b
+і 3: ESP32-PICO-D4 ა Flash/PSRAM༢
+ݼ଀ӫልଽ Flashልຓ PSRAM
+31 CLK FLASH_CLK PSRAM_CLK
+25 IO16 FLASH_CS —
+29 SD31 — PSRAM_CS
+33 SD1 SI/SIO0 SI/SIO0
+27 IO17 SO/SIO1 SI/SIO1
+32 SD0 WP/SIO2 SIO2
+30 CMD HOLD/SIO3 SIO3
+1ၰ SD3 ႨႿ PSRAM_CSđ֌္ॖၛ࿊ᄴః෰ GPIOb
+࠯16
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 17---
+2࢖ܵ
+2.2 ESP32-PICO-V3/ESP32-PICO-V3-02
+2.2. 1҃अ
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+11
+12
+36
+35
+34
+33
+32
+31
+30
+29
+28
+27
+26
+25
+13
+14
+15
+16
+17
+18
+19
+20
+21
+22
+23
+24
+48
+47
+46
+45
+44
+43
+42
+41
+40
+39
+38
+37
+49 GND
+VDDA
+LNA_IN
+VDDA3P3
+VDDA3P3
+SENSOR_VP/I36
+SENSOR_CAPP/I37
+SENSOR_CAPN/I38
+SENSOR_VN/I39
+EN
+VDET_1/I34
+VDET_2/I35
+32K_XP/IO32
+32K_XN/IO33
+IO25
+IO26
+IO27
+MTMS/IO14
+MTDI/IO12
+VDD3P3_RTC
+MTCK/IO13
+MTDO/IO15
+IO2
+IO0
+IO4
+NC
+NC
+IO5
+SD1/IO8
+SD0/IO7
+CLK/IO6
+CMD/IO11
+SD3/IO10
+SD2/IO9
+IO20
+VDD_SDIO
+NC
+NC
+NC
+VDDA
+NC
+NC
+VDDA
+IO21
+U0TXD/IO1
+U0RXD/IO3
+IO22
+IO19
+VDD3P3_CPU
+๭ 4: ESP32-PICO-V3/ESP32-PICO-V3-02൪๭Ď
+࠯17
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 18---
+2࢖ܵ2.2.2ඍ
+і 4ඍ ඪૼ:
+1.đऎุೂ༯ğ
+• GPIO –࢖ܵଽᇂഈঘ/ਫ਼b
+• GPIO –ልଽ flash/PSRAMࢫ2.2.3 ESP32-PICO-V3/ESP32-PICO-V3-02 ა Flash/PSRAM࢖֥ܵ
+༢b
+• GPIO –ିᆭ၂ğ
+– Strapping࢖ܵ– ࢫ3஥ᇂཛb
+– JT AG१ –ିb
+– UART१ –ିb
+2.Ⴟ ESP32-PICO-V3ğIO6/IO7/IO8/IO9/IO10/IO11/IO20 Ⴎ VDD_SDIOđVDD_SDIOቔb
+3.ିࢫ2.3ି଀ӫ൤ၬb
+4. ো྘ğI/O — ൻೆ/ൻԛĠI — ൻೆb
+і 4: ESP32-PICO-V3/ESP32-PICO-V3-02ඍ
+଀ӫݼো྘ି
+ଆ୅
+VDDA 1ჷჷ
+LNA_IN 2 I/O ഝ௔ൻೆൻԛ
+VDDA3P3 3ჷჷ
+VDDA3P3 4ჷჷ
+VDD3P3_RTC
+SENSOR_ VP/I36 5 I GPIO36, ADC1_CH0, RTC_GPIO0
+SENSOR_CAPP/I37 6 I GPIO37 , ADC1_CH1, RTC_GPIO1
+SENSOR_CAPN/I38 7 I GPIO38, ADC1_CH2, RTC_GPIO2
+༯်
+࠯18
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 19---
+2࢖ܵі 4 –ഈ်
+଀ӫݼো྘ି
+SENSOR_ VN/I39 8 I GPIO39, ADC1_CH3, RTC_GPIO3
+EN 9 I
+௜ğྉோ൐ିĠ
+оĠ
+ॢb
+VDET_1/I34 10 I ADC1_CH6, RTC_GPIO4
+VDET_2/I35 11 I ADC1_CH7 , RTC_GPIO5
+32K_XP/IO32 12 I/O ADC1_CH4, TOUCH9, RTC_GPIO9, 32K_XP č32.768 kHzᆒൻೆĎ
+32K_XN/IO33 13 I/O ADC1_CH5, TOUCH8, RTC_GPIO8, 32K_XN č32.768 kHzᆒൻԛĎ
+IO25 14 I/O GPIO25, DAC_1, ADC2_CH8, RTC_GPIO6, EMAC_RXD0
+IO26 15 I/O GPIO26, DAC_2, ADC2_CH9, RTC_GPIO7 , EMAC_RXD1
+IO27 16 I/O GPIO27 , ADC2_CH7 , TOUCH7 , RTC_GPIO17 , EMAC_RX_DV
+MTMS/IO14 17 I/O ADC2_CH6, TOUCH6, RTC_GPIO16, HSPICLK, HS2_CLK, SD_CLK, EMAC_ TXD2, MTMS
+MTDI/IO12 18 I/O ADC2_CH5, TOUCH5, RTC_GPIO15, HSPIQ, HS2_DA T A2, SD_DA T A2, EMAC_ TXD3, MTDI
+VDD3P3_RTC 19ჷ RTC IOჷൻೆ
+MTCK/IO13 20 I/O ADC2_CH4, TOUCH4, RTC_GPIO14, HSPID, HS2_DA T A3, SD_DA T A3, EMAC_RX_ER, MTCK
+MTDO/IO15 21 I/O ADC2_CH3, TOUCH3, RTC_GPIO13, HSPICS0, HS2_CMD, SD_CMD, EMAC_RXD3, MTDO
+IO2 22 I/O ADC2_CH2, TOUCH2, RTC_GPIO12, HSPIWP , HS2_DA T A0, SD_DA T A0
+IO0 23 I/O ADC2_CH1, TOUCH1, RTC_GPIO11, CLK_OUT1, EMAC_ TX_CLK
+IO4 24 I/O ADC2_CH0, TOUCH0, RTC_GPIO10, HSPIHD, HS2_DA T A1, SD_DA T A1, EMAC_ TX_ER
+VDD_SDIO
+NC 25 — NCđ౨ҕॉჰ৘๭Ď
+VDD_SDIO 26ჷჷൻԛ
+IO20 27 I/O GPIO20
+SD2/IO9 28 I/O ESP32-PICO-V3: GPIO9, SD_DA T A2, HS1_DA T A2, U1RXD
+ESP32-PICO-V3-02:ልଽ PSRAM
+SD3/IO10 29 I/O ESP32-PICO-V3: GPIO10, SD_DA T A3, HS1_DA T A3, U1TXD
+ESP32-PICO-V3-02:ልଽ PSRAM
+༯်
+࠯19
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 20---
+2࢖ܵі 4 –ഈ်
+଀ӫݼো྘ି
+CMD/IO11 30 I/Oልଽ flash
+CLK/IO6 31 I/Oልଽ flash
+SD0/IO7 32 I/O GPIO7 , SD_DA T A0, HS1_DA T A0, U2RTS
+SD1/IO8 33 I/O GPIO8, SD_DA T A1, HS1_DA T A1, U2CTS
+VDD3P3_CPU
+IO5 34 I/O GPIO5, VSPICS0, HS1_DA T A6, EMAC_RX_CLK
+NC 35 — NCđ౨ҕॉჰ৘๭Ď
+NC 36 — NCđ౨ҕॉჰ৘๭Ď
+VDD3P3_CPU 37ჷ CPU IOჷൻೆ
+IO19 38 I/O GPIO19, VSPIQ, U0CTS, EMAC_ TXD0
+IO22 39 I/O GPIO22, VSPIWP , U0RTS, EMAC_ TXD1
+U0RXD/IO3 40 I/O GPIO3, U0RXD, CLK_OUT2
+U0TXD/IO1 41 I/O GPIO1, U0TXD, CLK_OUT3, EMAC_RXD2
+IO21 42 I/O GPIO21, VSPIHD, EMAC_ TX_EN
+ଆ୅
+VDDA 43ჷჷ
+NC 44 — NCđ౨ҕॉჰ৘๭Ď
+NC 45 — NCđ౨ҕॉჰ৘๭Ď
+VDDA 46ჷჷ
+NC 47 — NCđ౨ҕॉჰ৘๭Ď
+NC 48 — NCđ౨ҕॉჰ৘๭Ď
+1ၰ SD3 ႨႿ PSRAM_CSđ֌္ॖၛ࿊ᄴః෰ GPIOb
+࠯20
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 21---
+2࢖ܵ
+2.2.3 ESP32-PICO-V3/ESP32-PICO-V3-02 ა Flash/PSRAM༢
+і 5 ਙԛਔ ESP32-PICO-V3/ESP32-PICO-V3-02ልଽ flash/PSRAM༢bࢤ
+ash/PSRAMႨႿః෰Ⴈ๯b
+і 5: ESP32-PICO-V3/ESP32-PICO-V3-02 ა Flash/PSRAM༢
+ݼ଀ӫልଽ Flashልଽ PSRAM
+31 CLK/IO6 FLASH_CLK —
+30 CMD/IO11 FLASH_CS —
+28 SD2/IO9 — PSRAM_CS
+29 SD3/IO10 — PSRAM_CLK
+2.3ି଀ӫ൤ၬ
+ି଀ӫ൤ၬೂі 6 ෮ൕb
+і 6:ି଀ӫ൤ၬ
+ି ൤ၬ
+GPIOx ๙Ⴈൻೆൻԛčx սі GPIOĎ bGPIOି
+ྐ༏౨Ұु uESP32඀v >੣ IO MUXb
+MTCK/MTDO/MTDI/MTMS JT AGb
+32K_XP/XN 32 KHz ຓ҆ൈᇒൻೆ/ࢤESP32-PICOᆒĎ bP/N֥
+ᆞ/b
+RTC_GPIOx RTC֥GPIOିb
+TOUCHxିb
+ADCx_CHy ଆ/đx սі ADCđyb
+DAC_x ඔ/ଆॶđx սі DACb
+CLK_OUTxൈᇒൻԛđxb
+SPI* SPI0/1ିđ* սі CLK, CS0, D (MOSI), Q (MISO), WP (write-protect), HD
+(hold)b
+HSPI* SPI2ିđ* սі CLK, CS0, D, Q, WP , HDb
+VSPI* SPI3ିđ* սі CLK, CS0, D, Q, WP , HDb
+U0* UART0đ* սі CTS, RTS, RXD, TXDb
+U1* UART1đ* սі CTS, RTS, RXD, TXDb
+U2* UART2đ* սі CTS, RTS, RXD, TXDb
+SD_* SDIOđ* սі CLK, CMD, DA T A0~ DA T A3b
+HS1_* SDIO१ 1đ* սі CLK, CMD, STROBE, DA T A0~ DA T A7b
+HS2_* SDIO१ 2đ* սі CLK, CMD, DA T A0~ DA T A3b
+NCԛb
+2.4 ESP32-PICOಸྟ
+ESP32-PICOі 7థ
+ҵၳྟb
+࠯21
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 22---
+2࢖ܵ
+і 7: ESP32-PICOಸྟ
+ݼESP32-PICO-D4 ESP32-PICO-V3 ESP32-PICO-V3-02
+5, 6, 7 , 8, 10,
+11
+ႨቔൻೆđॖၛႨቔ RTC
+GPIO
+ႨቔൻೆđॖၛႨቔ RTC
+GPIO
+ႨቔൻೆđॖၛႨቔ RTC
+GPIO
+12, 13, 14, 15,
+16, 17 , 18, 20,
+21, 22, 23,
+24
+ॖၛႨቔ RTC GPIO ॖၛႨቔ RTC GPIO ॖၛႨቔ RTC GPIO
+25 GPIO16ልଽ
+flash NC NC
+27 GPIO17ልଽ
+flash GPIO20đ൐Ⴈ҂൳ཋᇅ GPIO20đ൐Ⴈ҂൳ཋᇅ
+28 GPIO9đ൐Ⴈ҂൳ཋᇅ GPIO9đ൐Ⴈ҂൳ཋᇅ GPIO9ልଽ
+PSRAM
+29 GPIO10đ൐Ⴈ҂൳ཋᇅ GPIO10đ൐Ⴈ҂൳ཋᇅ GPIO10ልଽ
+PSRAM
+30 GPIO11ልଽ
+flash
+GPIO11ልଽ
+flash
+GPIO11ልଽ
+flash
+31 GPIO6ልଽ
+flash
+GPIO6ልଽ
+flash
+GPIO6ልଽ
+flash
+32 GPIO7ልଽflash GPIO7đ൐Ⴈ҂൳ཋᇅ GPIO7đ൐Ⴈ҂൳ཋᇅ
+33 GPIO8ልଽ
+flash GPIO8đ൐Ⴈ҂൳ཋᇅ GPIO8đ൐Ⴈ҂൳ཋᇅ
+34, 38, 39,
+42 GPIOđ൐Ⴈ҂൳ཋᇅ GPIOđ൐Ⴈ҂൳ཋᇅ GPIOđ൐Ⴈ҂൳ཋᇅ
+35 GPIO18đ൐Ⴈ҂൳ཋᇅ NC NC
+36 GPIO23đ൐Ⴈ҂൳ཋᇅ NC NC
+40 U0RXD U0RXD U0RXD
+41 U0TXD U0TXD U0TXD
+࠯22
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 23---
+3஥ᇂཛ
+3஥ᇂཛ
+ඪૼğ
+ၛ༯ଽಸᅋሱ uESP32඀v >ࢫ஥ᇂཛb
+ݖStrappingބ࢖ܵeFuseҕ
+აğ
+•ଆൔ
+– StrappingğGPIO0ބGPIO2
+• ଽᇂ LDO (VDD_SDIO)࿢
+– StrappingğMTDI
+– eFuse ҕඔğEFUSE_SDIO_FORCEބEFUSE_SDIO_ TIEH
+• U0TXD յႆ
+– StrappingğMTDO
+• SDIOൻೆൻԛൈ྽
+– StrappingğMTDOބGPIO5
+• JT AGჷ
+– eFuse ҕඔğEFUSE_DISABLE_JT AG
+ഈඍ eFuseଏಪᆴनູ 0beFuse ᆺିഎཿ၂Ցđ၂֊എཿູ 1ູ 0b
+എཿ eFuseྐ༏đ౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫeFuse ॥ᇅఖb
+ഈඍ strapping௜ᆴĎ౼थႿ
+ଽ҆೐ഈঘ/ሑ෿b
+і 8: Strappingଏಪ஥ᇂ
+Strapping࢖ܵଏಪ஥ᇂ ᆴ
+GPIO0 ഈঘ 1
+GPIO2 ༯ঘ 0
+MTDI ༯ঘ 0
+MTDO ഈঘ 1
+GPIO5 ഈঘ 1
+э strappingຓ҆༯ঘ/ݔESP32ࠏMCUՖഡСđstrappingܵ
+ࠏMCU ॥ᇅb
+෮Ⴕ strapping໊ൈđ෭թఖҐဢѩթԥཌྷႋ strappingו
+bၹՎđstrapping౼đstrapping
+ቔູ௴๙ IO൐Ⴈb
+Strappingൈ྽ླ቎࿖і 9๭ 5֥ࡗބࡗb
+࠯23
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 24---
+3஥ᇂཛ
+і 9: Strappingൈ྽ҕඔඪૼ
+ҕඔ ඪૼ ቋཬᆴ (ms)
+tSU
+ࡗۚCHIP_PU֥
+ࡗ0
+tH
+ࡗࠧCHIP_PUastrappingэູ௴๙ IO࢖ܵ
+౼ strappingࡗ1
+Strapping pin
+VIH_nRST
+VIH
+tSU tH
+CHIP_PU
+๭ 5: Strappingൈ྽ҕඔ๭
+3. 1ଆൔ॥ᇅ
+đGPIO0ބGPIO2і 10ଆൔ॥ᇅb
+і 10:ଆൔ॥ᇅ
+ଆൔ GPIO0 GPIO2
+SPI Boot ଆൔ 1 1 ಩ၩᆴ
+Joint Download Boot ଆൔ 2 0 0
+1ՙଏಪ஥ᇂb
+2 Joint Download Bootٚ
+ൔğ
+• SDIO Download Boot
+• UART Download Boot
+ᄝ Joint Download Boot๭ 6b
+࠯24
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 25---
+3஥ᇂཛ
+๭ 6:ੀӱ
+uart_download_disऎุྛູğ
+Վ uart_download_dis ഡᇂູ 1ࣇESP32 ྉோϱЧ v3.0ၛഈᆦӻĎ b
+3.2 ଽᇂ LDO (VDD_SDIO)࿢॥ᇅ
+໊ൈđMTDI ॖႨႿ࿊ᄴ VDD_SDIO࿢ğ
+• MTDI = 0 ൈčଏಪĎ đVDD_SDIO Ⴎ VDD3P3_RTC྘ᆴູ 3.3 Vࢫ
+uESP32඀v >ࢫ৘b
+• MTDI = 1 ൈđVDD_SDIO ॖ࿊ᄴႮଽᇂ LDO࿢ູ 1.8 VĎ b
+EFUSE_SDIO_FORCE ഡᇂູ 1ିbՎൈ VDD_SDIO࿢Ⴎ EFUSE_SDIO_ TIEHᆴथ
+ğ
+• EFUSE_SDIO_ TIEH = 0ൈđVDD_SDIOࢤ1.8 V LDOĠ
+• EFUSE_SDIO_ TIEH = 1ൈđVDD_SDIOࢤVDD3P3_RTCb
+࠯25
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 26---
+3஥ᇂཛ
+3.3 U0TXD յႆ॥ᇅ
+ӱᇏđMTDO ॖႨႿ॥ᇅ U0TXD յႆđೂі 11 ෮ൕb
+і 11: U0TXD յႆ॥ᇅ
+U0TXD յႆ॥ᇅ MTDO
+൐ି 1 1
+о 0
+1ՙଏಪ஥
+ᇂb
+3.4 SDIOൻೆൻԛൈ྽॥ᇅ
+MTDOބGPIO5ॖႨႿ॥ᇅ SDIOі 12 SDIOൻೆൻԛൈ྽॥
+ᇅb
+і 12: SDIOൻೆൻԛൈ྽॥ᇅ
+ခ॥ᇅ MTDO GPIO5
+ခൻԛ 0 0
+ခҐဢഈശခൻԛ 0 1
+ခൻԛ 1 0
+ഈശခҐဢഈശခൻԛ 1 1
+1ՙଏಪ஥ᇂb
+3.5 JT AGჷ॥ᇅ
+ഡᇂ EFUSE_DISABLE_JT AGູ 1о JT AGჷb
+࠯26
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 27---
+4 ຓഡ
+4 ຓഡ
+4. 1ඍ
+ESP32-PICOຓഡđЇও SPIaI2SaUARTaI2Cඔ॥ᇅఖaTWAI®aADCaDACaԨଃԮ
+b
+བྷ༥ྐ༏đ౨ҕॉuESP32඀v >ࢫି૭ඍb
+ඪૼğ
+ESP32-PICOބESP32ିഈཌྷරbၛ༯ଽಸԛሱ uESP32඀v >ࢫି૭ඍb
+෮Ⴕ IOᄝ SiP ഈႄԛđၹՎᆃུྐ༏҂ປಆൡႨႿ ESP32-PICOb
+ྐ༏đॖҕॉuESP32ඌҕॉ൭Ҩv >ࢫਙіb
+4.2 ඔሳຓഡ
+4.2. 1 ๙Ⴈൻೆ/१ (GPIO)
+ESP32Ⴕ 34۱GPIOো GPIOğ
+֥GPIO֥GPIO֥GPIO֥GPIOۿ
+֥GPIO ॖၛФ஥ᇂູඔሳ GPIOb
+֥GPIOॖၛФ஥ᇂູଽ҆ഈঘ/؀ݖ
+টӁള CPUඔሳ IOܵ
+ିđ২ೂ
+SDIOaUARTaSPIྐ༏౨ҕॉ uESP32඀v >੣ IO_MUXᄎྛ
+ൈđGPIOູЌӻሑ෿b
+བྷ༥ྐ༏౨ҕॉ uESP32඀v >ࢫ஥đuESP32඀v >ڸ
+੣ A – ESP32ౢֆބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.2१ (SPI)
+ESP32Ⴕ 3 ቆ SPIčSPIaHSPIބVSPIଆൔđᄝ 1-lineࠇ۽1/2/4-line۽
+ቔb
+GP-SPIč๙Ⴈ SPIหྟ
+•ၛ byte ູֆ໊ॖ஥ᇂ
+•۽/๙ྐ
+•ଆൔൈᇒॖ஥ᇂ
+•ྟ (CPOL)ൈᇒཌྷ໊ (CPHA) ॖ஥ᇂ
+• ൈᇒॖ஥ᇂ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫSPI ॥ᇅఖb
+࠯27
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 28---
+4 ຓഡ
+஥
+SPIݖIO MUX ა GPIO6 ~ GPIO11ႨbHSPIݖIO MUX ა GPIO2đGPIO4đGPIO12 ~
+GPIO15ႨbVSPIݖIO MUX ა GPIO5đGPIO18 ~ GPIO19 đGPIO21 ~ GPIO23Ⴈb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.3ఖ (UART)
+ESP32֥UART ႨႿྉோაຓ҆ UART൬bESP32ᄝᇶ༢๤ᇏ
+֥UARTݻۿ֮۱LP UART ቆӮb
+หྟ
+•ѯหੱ
+• RAM Ⴎ TX FIFOބRX FIFOႨ
+•ି
+•؇
+•ᆦӻఅ୽཮ဒ໊
+• ᆦӻၳ҄๙ྐčRS232ބRS485ބIrDA
+• ᆦӻ DMA෎ඔऌ๙ྐ
+• ᆦӻ UARTྜଆൔ
+•ੀ॥
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫUART ॥ᇅఖ (UART)b
+஥
+UARTॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.4 I2C१
+ESP32 Ⴕ 2۱I2C१ॖၛႨቔ I2Cଆൔb
+หྟ
+•۱I2Cᄝᇶ༢๤ᇏ (I2C)༢๤ᇏ (LP I2C)
+• ᆦӻѓሙଆൔ (100 Kbit/s)
+•෎ଆൔ (400 Kbit/s)
+•ॖղ 5 MHzđ֌൳ᇅႿ SDA؇
+•ᆦӻ 7ބ10ᆶ࿙ᆶଆൔ
+࠯28
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 29---
+4 ຓഡ
+•о SCL ൈᇒൌགྷ৵࿃ඔऌԮൻ
+•ି
+թఖট॥ᇅ I2CႋႨb
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫI2C ॥ᇅఖ (I2C)b
+஥
+I2Cॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.5 I2S१
+ESP32֥I2S१đหљൡႨႿඔሳၻ௔ႋႨb
+หྟ
+•ଆൔ
+•๙ྐ
+•ᇕၻ௔ѓሙ
+•ൻԛൈᇒ
+• ᆦӻ PDMൻೆൻԛ
+•ඔऌଆൔॖ஥ᇂ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫI2S ॥ᇅఖ (I2S)b
+஥
+I2Sॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.6ຓဪ॥
+ຓဪ॥ (RMT)b
+หྟ
+•ݼ
+•ି
+•ഝఖ
+•ຓླྀၰ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫຓဪ॥ (RMT)b
+࠯29
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 30---
+4 ຓഡ
+஥
+RMTॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.7ඔ॥ᇅఖ (PCNT)
+ඔ॥ᇅఖ (PCNT)ඔb
+หྟ
+•ඔఖֆჭ
+•֥ݼژ16-bit֡
+•ඔଆൔ
+•રՏੲѯ
+•ඔ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫඔ॥ᇅఖ (PCNT)b
+஥
+ॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2.8 LED PWM ॥ᇅఖ
+LED PWM ॥ᇅఖ (LEDC) ႨႿളӮႨႿ LED֥PWMb
+หྟ
+•֥PWM ളӮఖ
+• ቋն PWMູ 20 ໊
+•ൈఖđऎႵ 20ඔఖၮԛᆴ
+•ࢫטPWMཌྷ໊
+• PWMט
+•э
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫLED PWM ॥ᇅఖ (LEDC)b
+஥
+LED PWMॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+࠯30
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 31---
+4 ຓഡ
+4.2.9ᇅఖ (MCPWM)
+PWMݣPWMൈఖaPWMބ1ѽሚሰ
+۱PWM ᆳྛఖູ 1۱PWMѽሚሰଆ
+b
+หྟ
+•۱PWM௔ੱ॥ᇅ
+–۱PWM֥8௔ఖ
+– PWM֥16ඔ
+ଆൔ
+–ؿPWMൈఖᇗᄛ,๝҄
+๝҄ჷॖ࿊ᄴ
+•۱PWMؓ
+–۱PWMᇏᄎྛ
+–љഡᇂ
+–ᇅ PWMऍնቔႨ
+•ҩଆॶ
+–၂Ցྟଆൔ༯ԩ৘
+–ॖ఼ᇅ PWM௜
+•ԩ৘
+–ҩਈ
+–ҩਈ
+–ᅝॢбҩਈ
+–ੀ/ږ
+–3۱32թఖ
+–ྟॖ࿊
+–ൈఖॖၛა PWM๝҄
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫᇅఖ (PWM)b
+஥
+MCPWMॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2. 10 SD/SDIO/MMC॥ᇅఖ
+ESP32۱SD/SDIO/MMC॥ᇅఖb
+࠯31
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 32---
+4 ຓഡ
+หྟ
+•ຓ҆व
+• ᆦӻ SD թԥव 3.0ބ3.01 ѓሙ
+• ᆦӻ SDIO 3.0 ϱЧ
+• ᆦӻ CE-A T A 1.1ϱЧ
+•ૂุवčMMC 4.41 ϱЧaeMMC 4.5ބ4.51 ϱЧĎ
+ղ 80 MHzൈᇒൻԛđѩ౏ᆦӻ 3 ᇕඔऌሹཌଆൔğ1 bita4 bitބ8 bitbᄝ 4-bit ඔऌሹཌଆ
+ൔᇏđॖၛᆦӻ 2۱SD/SDIO/MMC4.41ᆦӻ 1ၛ 1.8 V֥SD वb
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫSD/MMC॥ᇅఖb
+஥
+SD/SDIO/MMCݖIO MUX ა GPIO2đGPIO4đGPIO6 ~ GPIO15Ⴈb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2. 11 SDIO/SPI॥ᇅఖ
+ESP32֥SDIO 2.0νಆඔሳൻೆ/ൻԛ (SDIO)ᆦӻđᄍྸ SDIO ᇶ
+ݖSDIO໙ ESP32b
+หྟ
+•ຶູ 0 ᇀ 50 MHzđᆦӻ SPIa1-bit SDIOބ4-bit SDIOԮൻଆൔ
+•ൈᇒшခॖ஥ᇂ
+•թఖ
+•ඔऌԮൻ
+•แԉ SDIOఙ SDIOแԉඔऌ
+•ॶնཬॖղ 512ࢫ
+•ٚؓ؎
+•֥DMA
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫSDIO॥ᇅఖb
+஥
+SDIO/SPIݖIO MUX ა GPIO2đGPIO4đGPIO6 ~ GPIO15Ⴈb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥ބ
+uESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+࠯32
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 33---
+4 ຓഡ
+4.2. 12१
+१ (TWAI®)Ѭ๙ྐླྀၰbTWAI๙
+ྐb
+หྟ
+•ಸ ISO 11898-1 ླྀၰčCANٓܿ2.0Ď
+•ൔč11-bitൔč29-bitĎ
+• ᆦӻ෎ੱğ
+– ྉோϱЧ v0.0/v1.0/v1.0ᆦӻ 25 Kbit/s ~ 1 Mbit/s ໊෎ੱ
+– ྉோϱЧ v3.0/v3.1ᆦӻ 12.5 Kbit/s ~ 1 Mbit/s ໊෎ੱ
+•ሱҩଆൔ
+• 64൬ FIFO
+•ሱ൬
+•චੲѯఖଆൔĎ
+•ാѽሚ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫ१ (TWAI)b
+஥
+TWAIॖၛູ಩ၩ GPIOݖGPIOइᆔ஥ᇂb
+ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥
+ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.2. 13 ၛ෾ຩ MAC१
+ESP32ކژ۱IEEE-802.3-2008໙॥ᇅఖ (MAC)१bESP32۱
+१ྉோ (PHY)ൌุ LANݖ17۱MIIࠇݼ9
+۱RMIIა ESP32b
+หྟ
+• 10 Mbpsބ100 Mbps෎ੱ
+•֥DMA ॥ᇅఖൌགྷၛ෾ຩ MAC१აህႨ SRAM෎Ԯൻ
+•֥࠺MAC ᆠčᆦӻ VLANĎ
+•۽CSMA/CD)Ҡቔ
+• MAC ॥ᇅሰҪč॥ᇅᆠĎ
+• 32-bit CRCཨԢ
+•ੲଆൔ
+•֥32-bit ሑ෿઒
+࠯33
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 34---
+4 ຓഡ
+• ଽ҆ FIFOෂ FIFO൬ FIFO नູ 512 ሳ (32-bit)
+•ކژIEEE 1588 2008 (PTP V2)ࡱPTPླྀၰĎ
+• 25 MHz/50 MHzൈᇒൻԛ
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫၛ෾ຩ (MAC)b
+஥
+Ⴟၛ෾ຩ MACྐ༏đ ౨ҕॉuESP32඀v >ࢫ஥ބ
+uESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.3 ଆ୅ຓഡ
+4.3. 1 ଆ/ఖ (ADC)
+ESP32Ӯਔ 2۱12 ໊ SAR ADCᆦӻ 18đESP32֥ULP ླྀԩ৘ఖ
+ྜ CPUb
+і 13 ૭ඍਔ ADC หྟğ
+і 13: ADC หྟ
+ҕඔ ૭ඍ ቋཬᆴ ቋնᆴ ֆ໊
+DNLཌྟĎ RTC ॥ᇅఖĠADCࢤ100 nFಸĠ
+ൻೆູ DCĠӈ໑ 25 °CĠWi-Fi&BTо
+⚶7 7 LSB
+INLཌྟĎ ⚶12 12 LSB
+؇RTC ॥ᇅఖ — 200 ksps
+DIG ॥ᇅఖ — 2 Msps
+ඪૼğ
+• Atten = 3 ൈđҩਈᆴնႿ 3000࿢ᆴჿູ 2450 mVb
+•֥ݺ۷֤ࠆDNLb
+• VDD3P3_RTC֥GPIO቎൯і 18ႄೆ ADC ҩ
+ቔb
+Ⴕ ±6%ҩਈҵၳbESP-IDFؓADC1ᇕمٚb൐Ⴈ eFuse Vref ҕॉ
+ೂі 14ሱྛ཮ሙb
+і 14: ADCݔࢲ
+ҕඔ ૭ඍ ቋཬᆴ ቋնᆴ ֆ໊
+ሹ༂ҵ
+Atten = 0,ຶ 100 ∼ 950 mV ⚶23 23 mV
+Atten = 1,ຶ 100 ∼ 1250 mV ⚶30 30 mV
+Atten = 2,ຶ 150 ∼ 1750 mV ⚶40 40 mV
+Atten = 3,ຶ 150 ∼ 2450 mV ⚶60 60 mV
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫԩ৘b
+࠯34
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 35---
+4 ຓഡ
+஥
+ॖ஥ᇂ 18֥࢖ܵ۱ADCb
+བྷ༥ྐ༏đ౨ҕॉ uESP32඀v >ࢫ஥ބ
+uESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOइᆔ (GPIO, IO MUX) b
+4.3.2 ඔ/ఖ (DAC)
+ESP32 Ⴕ 2۱8-bit DACࡼ2ູ 2ቔb
+DACބ1ԊఖቆӮbᆃ 2۱DAC࿢൐Ⴈb
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫԩ৘b
+஥
+ॖ஥ᇂ GPIO 25ބGPIO 26བྷ༥ྐ༏đ౨ҕॉ
+uESP32඀v >ࢫ஥ބuESP32ඌҕॉ൭Ҩv >ࢫIO MUXބGPIOࢌ
+इᆔ (GPIO, IO MUX) b
+4.3.3ఖ
+ESP32ղ 10ۋGPIOಸҵၳbᆃ
+ࠇ
+ׄ؟۷
+஥
+і 15 ਙԛਔ 10ۋGPIOb
+і 15: ESP32ۋGPIO
+଀ӫ଀ӫ
+T0 GPIO4
+T1 GPIO0
+T2 GPIO2
+T3 MTDO
+T4 MTCK
+T5 MTDI
+T6 MTMS
+T7 GPIO27
+T8 32K_XN
+T9 32K_XP
+བྷ༥ྐ༏౨ҕॉ uESP32ඌҕॉ൭Ҩv >ࢫԩ৘b
+ඪૼğ
+ESP32ҩ൫༢๤ (CS)Ⴕ෮ཋᇅb
+࠯35
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 36---
+5గหྟ
+5గหྟ
+5. 1ᆴ
+ӑԛі 16ᆴᄝ
+༯ӑԛі 17ࡱ༯ॖ
+ॖौྟb
+і 16:ᆴ
+ҕඔ ඪૼ ቋཬᆴ ቋնᆴ ֆ໊
+VDDA, VDD3P3, VDD3P3_RTC,
+VDD3P3_CPU, VDD_SDIO1࿢ ⚶0.3 3.6 V
+Ioutput2 IOੀ — 1100 mA
+TST ORE؇⚶40 85 °C
+1ჷთ౨ҕॉ uESP32඀v >੣ IO MUX b
+2 ᄝ 25 °C༯৵࿃ 24 ཬൈЌӻ෮Ⴕ IOቔປಆᆞӈb
+5.2ࡱ
+і 17:ࡱ
+ҕඔ ඪૼ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+VDDA, VDD3P3,
+VDD3P3_RTC1, VDD_SDIO2࿢ 3.0 3.3 3.6 V
+VDD3P3_CPU࿢ 1.8 3.3 3.6 V
+IV DDੀ 0.5 — — A
+T؇⚶40 — 85 °C
+1 ཿ eFuse ൈđVDD3P3_RTC ႋᇀഒ 3.3 Vb
+2 VDD_SDIOğ
+• VDD_SDIOࢤ3.3 V flash/ PSRAM ൈđႮ VDD3P3_RTCჿ 6 ΩbၹՎđ
+VDD_SDIOؓVDD3P3_RTCb
+• VDD_SDIOb
+࠯36
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 37---
+5గหྟ
+5.3గหྟ (3.3 V , 25 °C)
+і 18:గหྟ (3.3 V , 25 °C)
+ҕඔ ඪૼ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+CINಸ — 2 — pF
+VIH࿢ 0.75×VDD1 — VDD1+0.3 V
+VIL࿢ ⚶0.3 — 0.25×VDD1 V
+IIHੀ — — 50 nA
+IILੀ — — 50 nA
+VOH 4࿢ 0.8×VDD1 — — V
+VOL4࿢ — — 0.1×VDD1 V
+IOH
+ੀ
+(VDD1 = 3.3 V ,
+VOH >= 2.64 V ,
+ഡູ
+ቋնᆴ)
+VDD3P3_CPU׈
+ჷთ 1, 2 — 40 — mA
+VDD3P3_RTC׈
+ჷთ 1, 2 — 40 — mA
+VDD_SDIOჷ
+თ 1, 3 — 20 — mA
+IOL
+ੀ
+(VDD1 = 3.3 V , VOL = 0.495 V ,
+ഡູቋնᆴ)
+— 28 — mA
+RP Uቅ — 45 — kΩ
+RP Dቅ — 45 — kΩ
+VIH _nRST࿢čCHIP_PUຶĎ 0.75 × VDD 1 — VDD 1 + 0.3 V
+VIL_nRST CHIP_PU࿢ — — 0.6 V
+1 VDD ൞ I/Oჷđऎุ౨ҕॉ uESP32඀v >੣ IO MUX b
+2 VDD3P3_CPUބVDD3P3_RTCཬđՖჿ 40 mAჿ 29
+mAb
+3 VDD_SDIOཬđՖჿ 30ჿ 10 mAb
+4 VOHބVOLҩਈᆴb
+࠯37
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 38---
+5గหྟ
+5.4หྟ
+5.4. 1 Activeݻۿ֥
+Ⴟ 3.3 Vჷa25 °Cb
+Ⴟ 100%b
+оaCPUb
+і 19: Active ଆൔ༯ Wi-Fi (2.4 GHz)หྟ
+ቔଆൔ ഝ௔ଆൔ ૭ඍᆴ (mA)
+ActiveቔĎ
+ഝ (TX)
+802.11b, 1 Mbps, DSSS @ 19.5 dBm 370
+802.11g, 54 Mbps, OFDM @ 14 dBm 270
+802.11n, HT20, MCS7 @ 13 dBm 250
+802.11n, HT40, MCS7 @ 13 dBm 205
+൬ (RX) 802.11b/g/n, HT20 113
+802.11n, HT40 120
+5.4.2ݻۿ֥
+і 20:ݻۿ֥
+ቔଆൔ ૭ඍ྘ᆴ
+Modem-sleep1, 2 CPUቔሑ෿3
+240 MHz 30~68 mA
+160 MHz 27~44 mA
+ğ80 MHz 20~31 mA
+Light-sleep — 0.8 mA
+Deep-sleep
+ULPቔሑ෿4 150 µA
+ҩଆൔ5 100 µA @1% ᅝॢб
+RTCൈఖ + RTC թԥఖ 10 µA
+Ⴕ RTCቔሑ෿ 5 µA
+о CHIP_PUоሑ෿ 1 µA
+1 ҩਈ Modem-sleepඔऌൈđCPUቔሑ෿đcache ԩႿ idle ሑ෿b
+2 ᄝ Wi-Fiᄝ ActiveބModem-sleepэ
+b
+3 Modem-sleep ଆൔ༯đCPUđ௔ੱ౼थႿ CPUຓഡb
+4 Deep-sleepࣇULPቔሑ෿ൈđॖၛҠቔ GPIOݻۿ֮ࠣI2Cb
+5ҩଆൔൈđULPቔbADC ၛ 1%ቔđ
+྘ᆴູ 100 µAb
+࠯38
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 39---
+6 ഝ௔หྟ
+6 ഝ௔หྟ
+ഝ௔หྟіb
+ਫ਼ູ 0 Ω׈
+ቅb
+ຶđऎุ౨ҕ
+ॉuESP ഝ௔ҩ൫ᆷଲvb
+หљඪૼđഝ௔ҩ൫न൞ᄝ 3.3 V (±5%)ჷa25 °C༯ປӮb
+6. 1 Wi-Fi ഝ௔ (2.4 GHz)
+і 21: Wi-Fi۬ܿ
+଀ӫ ૭ඍ
+ຶ 2412 ~ 2484 MHz
+໭ཌѓሙ IEEE 802.11b/g/n
+6. 1. 1 Wi-Fiഝఖ (TX) หྟ
+і 22:ބEVMކژ802. 11ੱ
+ቋཬᆴ྘ᆴ ቋնᆴ
+෎ੱ (dBm) (dBm) (dBm)
+802.11b, 1 Mbps, DSSS — 19.5 —
+802.11b, 11 Mbps, CCK — 19.5 —
+802.11g, 6 Mbps, OFDM — 18.0 —
+802.11g, 54 Mbps, OFDM — 14.0 —
+802.11n, HT20, MCS0 — 18.0 —
+802.11n, HT20, MCS7 — 13.0 —
+802.11n, HT40, MCS0 — 18.0 —
+802.11n, HT40, MCS7 — 13.0 —
+і 23:ഝ EVM ҩ൫1
+ቋཬᆴ྘ᆴ ѓሙཋᆴ
+෎ੱ (dB) (dB) (dB)
+802.11b, 1 Mbps, DSSS — ⚶26.5 ⚶10.0
+802.11b, 11 Mbps, CCK — ⚶26.5 ⚶10.0
+802.11g, 6 Mbps, OFDM — ⚶24.0 ⚶5.0
+802.11g, 54 Mbps, OFDM — ⚶30.0 ⚶25.0
+802.11n, HT20, MCS0 — ⚶24.0 ⚶5.0
+802.11n, HT20, MCS7 — ⚶30.5 ⚶27 .0
+༯်
+࠯39
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 40---
+6 ഝ௔หྟ
+і 23 –ഈ်
+ቋཬᆴ྘ᆴ ѓሙཋᆴ
+෎ੱ (dB) (dB) (dB)
+802.11n, HT40, MCS0 — ⚶24.0 ⚶5.0
+802.11n, HT40, MCS7 — ⚶30.5 ⚶27 .0
+1ഝ EVMੱູі 22 Wi-Fiഝఖ
+(TX) หྟ྘ᆴb
+6. 1.2 Wi-Fi൬ఖ (RX) หྟ
+802.11b༂Їੱ (PER)ݖ8%đ802.11g/nݖ10%b
+і 24:؇
+ቋཬᆴ྘ᆴ ቋնᆴ
+෎ੱ (dBm) (dBm) (dBm)
+802.11b, 1 Mbps, DSSS — ⚶97 .0 —
+802.11b, 2 Mbps, DSSS — ⚶94.0 —
+802.11b, 5.5 Mbps, CCK — ⚶92.0 —
+802.11b, 11 Mbps, CCK — ⚶88.0 —
+802.11g, 6 Mbps, OFDM — ⚶93.0 —
+802.11g, 9 Mbps, OFDM — ⚶91.0 —
+802.11g, 12 Mbps, OFDM — ⚶89.0 —
+802.11g, 18 Mbps, OFDM — ⚶87 .0 —
+802.11g, 24 Mbps, OFDM — ⚶84.0 —
+802.11g, 36 Mbps, OFDM — ⚶80.0 —
+802.11g, 48 Mbps, OFDM — ⚶77 .0 —
+802.11g, 54 Mbps, OFDM — ⚶75.0 —
+802.11n, HT20, MCS0 — ⚶92.0 —
+802.11n, HT20, MCS1 — ⚶88.0 —
+802.11n, HT20, MCS2 — ⚶86.0 —
+802.11n, HT20, MCS3 — ⚶83.0 —
+802.11n, HT20, MCS4 — ⚶80.0 —
+802.11n, HT20, MCS5 — ⚶76.0 —
+802.11n, HT20, MCS6 — ⚶74.0 —
+802.11n, HT20, MCS7 — ⚶72.0 —
+802.11n, HT40, MCS0 — ⚶89.0 —
+802.11n, HT40, MCS1 — ⚶85.0 —
+802.11n, HT40, MCS2 — ⚶83.0 —
+802.11n, HT40, MCS3 — ⚶80.0 —
+802.11n, HT40, MCS4 — ⚶76.0 —
+802.11n, HT40, MCS5 — ⚶72.0 —
+802.11n, HT40, MCS6 — ⚶71.0 —
+802.11n, HT40, MCS7 — ⚶69.0 —
+࠯40
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 41---
+6 ഝ௔หྟ
+і 25:௜
+ቋཬᆴ྘ᆴ ቋնᆴ
+෎ੱ (dBm) (dBm) (dBm)
+802.11b, 1 Mbps, DSSS — 5 —
+802.11b, 11 Mbps, CCK — 5 —
+802.11g, 6 Mbps, OFDM — 0 —
+802.11g, 54 Mbps, OFDM — ⚶8 —
+802.11n, HT20, MCS0 — 0 —
+802.11n, HT20, MCS7 — ⚶8 —
+802.11n, HT40, MCS0 — 0 —
+802.11n, HT40, MCS7 — ⚶8 —
+і 26:ၝᇅ
+ቋཬᆴ྘ᆴ ቋնᆴ
+෎ੱ (dB) (dB) (dB)
+802.11b, 1 Mbps, DSSS — 35 —
+802.11b, 11 Mbps, CCK — 35 —
+802.11g, 6 Mbps, OFDM — 27 —
+802.11g, 54 Mbps, OFDM — 13 —
+802.11n, HT20, MCS0 — 27 —
+802.11n, HT20, MCS7 — 12 —
+802.11n, HT40, MCS0 — 16 —
+802.11n, HT40, MCS7 — 7 —
+6.2 ড࿩ഝ௔
+6.2. 1൬ఖ -Ԥඔऌੱ (BR)
+і 27:൬ఖหྟ -Ԥඔऌੱ (BR)
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+؇0.1% BER — — ⚶92 ⚶– dBm
+ݼ0.1% BER — 0 — — dBm
+ၝᇅб C/I — — +7 — dB
+࿊ᄴྟၝᇅб C/I
+F = F0 + 1 MHz — — ⚶6 dB
+F = F0 ⚶1 MHz — — ⚶6 dB
+F = F0 + 2 MHz — — ⚶25 dB
+F = F0 ⚶2 MHz — — ⚶33 dB
+F = F0 + 3 MHz — — ⚶25 dB
+F = F0 ⚶3 MHz — — ⚶45 dB
+ջຓቅೖ
+30 MHz ~ 2000 MHz ⚶10 — — dBm
+2000 MHz ~ 2400 MHz ⚶27 — — dBm
+༯်
+࠯41
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 42---
+6 ഝ௔หྟ
+і 27 –ഈ်
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+2500 MHz ~ 3000 MHz ⚶27 — — dBm
+3000 MHz ~ 12.5 GHz ⚶10 — — dBm
+ט޺— ⚶36 — — dBm
+6.2.2ഝఖ -Ԥඔऌੱ (BR)
+і 28:ഝఖหྟ -Ԥඔऌੱ (BR)
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+і 28ٚඪૼĎ — — 0 — dBm
+ᄹၭ॥ᇅ҄Ӊ — — 3 — dB
+ຶ — ⚶12 — +9 dBm
+20 dB ջॺ — — 0.9 — MHz
+ੱ
+F = F0 ± 2 MHz — ⚶55 — dBm
+F = F0 ± 3 MHz — ⚶55 — dBm
+F = F0 ± > 3 MHz — ⚶59 — dBm
+∆ f 1avg — — — 155 kHz
+∆ f 2max — 127 — — kHz
+∆ f 2avg/∆ f 1avg — — 0.92 — —
+ICFT — — ⚶7 — kHz
+௎၍෎ੱ — — 0.7 — kHz/50 µs
+ொ၍ (DH1) — — 6 — kHz
+ொ၍ (DH5) — — 6 — kHz
+ඪૼğ
+Ֆ 0֞7Ⴕ 8ຶՖ⚶12 dBm֞9 dBmࡆ1ࡆ3 dBbଏಪ
+љ 4ੱູ 0 dBmb
+6.2.3൬ఖ - ᄹ఼ඔऌੱ (EDR)
+і 29:൬ఖหྟ - ᄹ఼ඔऌੱ (EDR)
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+π/4 DQPSK
+؇0.01% BER — — ⚶92 — dBm
+ݼ0.01% BER — — 0 — dBm
+ၝᇅб C/I — — 11 — dB
+࿊ᄴྟၝᇅб C/I
+F = F0 + 1 MHz — ⚶7 — dB
+F = F0 ⚶1 MHz — ⚶7 — dB
+F = F0 + 2 MHz — ⚶25 — dB
+F = F0 ⚶2 MHz — ⚶35 — dB
+༯်
+࠯42
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 43---
+6 ഝ௔หྟ
+і 29 –ഈ်
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+F = F0 + 3 MHz — ⚶25 — dB
+F = F0 ⚶3 MHz — ⚶45 — dB
+8DPSK
+؇0.01% BER — — ⚶86 — dBm
+ݼ0.01% BER — — ⚶5 — dBm
+ၝᇅб C/I — — 18 — dB
+ၝᇅб C/I
+F = F0 + 1 MHz — 2 — dB
+F = F0 ⚶1 MHz — 2 — dB
+F = F0 + 2 MHz — ⚶25 — dB
+F = F0 ⚶2 MHz — ⚶25 — dB
+F = F0 + 3 MHz — ⚶25 — dB
+F = F0 ⚶3 MHz — ⚶38 — dB
+6.2.4ഝఖ - ᄹ఼ඔऌੱ (EDR)
+і 30:ഝఖหྟ - ᄹ఼ඔऌੱ (EDR)
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+і 28ٚඪૼĎ — — 0 — dBm
+ᄹၭ॥ᇅ҄Ӊ — — 3 — dB
+ຶ — ⚶12 — +9 dBm
+π/4 DQPSK max w0 — — ⚶0.72 — kHz
+π/4 DQPSK max wi — — ⚶6 — kHz
+π/4 DQPSK max |wi + w0| — — ⚶7 .42 — kHz
+8DPSK max w0 — — 0.7 — kHz
+8DPSK max wi — — ⚶9.6 — kHz
+8DPSK max |wi + w0| — — ⚶10 — kHz
+π/4 DQPSK؇ࣚ
+RMS DEVM — 4.28 — %
+99% DEVM — 100 — %
+Peak DEVM — 13.3 — %
+8 DPSK؇ࣚ
+RMS DEVM — 5.8 — %
+99% DEVM — 100 — %
+Peak DEVM — 14 — %
+ഝ F = F0 ± 1 MHz — ⚶46 — dBm
+F = F0 ± 2 MHz — ⚶44 — dBm
+F = F0 ± 3 MHz — ⚶49 — dBm
+F = F0 +/ ⚶> 3 MHz — — ⚶53 dBm
+EDRཌྷ໊щ઒ — — 100 — %
+࠯43
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 44---
+6 ഝ௔หྟ
+6.3ড࿩ഝ௔
+і 31:۬ܿ
+଀ӫ ૭ඍ
+ຶ 2402 ~ 2480 MHz
+ຶ ⚶12.0 ~ 9.0 dBm
+6.3. 1ഝఖ (TX) หྟ
+і 32:ড࿩ -ഝఖหྟ
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+௎၍
+Max. |fn|n=0, 1, 2, 3, ...k — 2.2 — kHz
+Max. |f0 − fn|n=2, 3, 4, ...k — 1.3 — kHz
+Max. |fn − fn−5|n=6, 7, 8, ...k — 1.5 — kHz
+|f1 − f0| — 0.6 — kHz
+ᇅหྟ
+∆ F 1avg — 247 .5 — kHz
+Min. ∆ F 2max (ᇀഒ 99.9%֥
+∆ F 2max) — 206.0 — kHz
+∆ F 2avg/∆ F 1avg — 0.86 — —
+ഝ
+± 2 MHz ொ၍ — ⚶55 — dBm
+± 3 MHz ொ၍ — ⚶57 — dBm
+> ± 3 MHz ொ၍ — ⚶59 — dBm
+6.3.2൬ఖ (RX) หྟ
+і 33:ড࿩ -൬ఖหྟ
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+؇30.8% PER — — ⚶96.5 — dBm
+ݼ30.8% PER — — 5 — dBm
+൬࿊ᄴྟ C/I
+֡F = F0 MHz — 10 — dB
+֡
+F = F0 + 1 MHz — 2 — dB
+F = F0 – 1 MHz — 4 — dB
+F = F0 + 2 MHz — ⚶21 — dB
+F = F0 – 2 MHz — ⚶20 — dB
+F = F0 + 3 MHz — ⚶32 — dB
+F = F0 – 3 MHz — ⚶45 — dB
+F ≥ F0 + 4 MHz — ⚶29 — dB
+F ≤ F0 – 4 MHz — ⚶40 — dB
+ཞ௔ੱ — — ⚶29 — dB
+ಠ F = F image + 1 MHz — ⚶29 — dB
+F = F image – 1 MHz — ⚶32 — dB
+༯်
+࠯44
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 45---
+6 ഝ௔หྟ
+і 33 –ഈ်
+ҕඔ ૭ඍ ቋཬᆴ྘ᆴ ቋնᆴ ֆ໊
+30 MHz ~ 2000 MHz — ⚶10 — dBm
+ջຓቅೖ 2003 MHz~ 2399 MHz — ⚶27 — dBm
+2484 MHz ~ 2997 MHz — ⚶27 — dBm
+3000 MHz ~ 12.75 GHz — ⚶10 — dBm
+ט޺— —⚶36 — dBm
+࠯45
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 46---
+7 ჰ৘๭7 ჰ৘๭
+܂ESP32-PICOਫ਼๭đЇওğESP32-PICO-D4aESP32-PICO-V3ބESP32-PICO-V3-02b
+ૄᅦჰ৘๭ᅚൕਔଽ҆ ESP32 SoCა SiPልഈཌྷႋ pad༢bႮႿ ESP32-PICOđ၂ུ SoCݼ
+ཌiiЇও XT AL_PaXT AL_NaCAP1aCAP2ࠣGPIO16/18/23čESP32-PICO-V3ބESP32-PICO-V3-02ĠၹՎđ෱ૌᄝ
+SiPຓ҆ padູ NCĎ b
+࠹PCBၘႮ SiP ଽ҆ԩ৘b
+࠯46
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 47---
+7 ჰ৘๭
+๭ 7: ESP32-PICO-D4 ჰ৘๭
+࠯47
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 48---
+7 ჰ৘๭
+๭ 8: ESP32-PICO-V3 ჰ৘๭
+࠯48
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 49---
+7 ჰ৘๭
+5
+5
+4
+4
+3
+3
+2
+2
+1
+1
+D
+D
+C
+C
+B
+B
+A
+A
+NC: No Component
+IO20
+Pin Mapping
+NC
+ESP32
+ESP32-PICO-V3-02
+VDDA
+LNA_IN
+VDD3P3
+VDD3P3
+SENSOR_VP
+SENSOR_CAPP
+SENSOR_CAPN
+SENSOR_VN
+CHIP_PU
+VDET_1
+VDET_2
+32K_XP
+32K_XN
+GPIO25
+GPIO26
+GPIO27
+MTMS
+MTDI
+VDD3P3_RTC
+MTCK
+MTDO
+GPIO2
+GPIO0
+GPIO4
+GPIO16
+VDD_SDIO
+GPIO17
+SD_DATA_2
+SD_DATA_3
+SD_CMD
+SD_CLK
+SD_DATA_0
+SD_DATA_1
+GPIO5
+GPIO18
+GPIO23
+VDD3P3_CPU
+GPIO19
+GPIO22
+U0RXD
+U0TXD
+GPIO21
+VDDA
+XTAL_N
+XTAL_P
+VDDA
+CAP2
+CAP1
+GND
+VDDA
+LNA_IN
+VDD3P3
+VDD3P3
+SENSOR_VP
+SENSOR_CAPP
+SENSOR_CAPN
+SENSOR_VN
+EN
+VDET_1
+VDET_2
+32K_XP
+32K_XN
+IO25
+IO26
+IO27
+MTMS
+MTDI
+VDD3P3_RTC
+MTCK
+MTDO
+IO2
+IO0
+IO4
+NC
+VDD_SDIO
+SD_DATA_2
+SD_DATA_3
+SD_CMD
+SD_CLK
+SD_DATA_0
+SD_DATA_1
+IO5
+NC
+NC
+VDD3P3_CPU
+IO19
+IO22
+U0RXD
+U0TXD
+IO21
+VDDA
+NC
+NC
+VDDA
+NC
+NC
+GND
+EN
+VDET_2/I35
+SD_CLK/IO6
+SD_CMD/IO11
+SENSOR_VP/I36
+GPIO16
+GPIO18
+GPIO23
+GPIO17
+SENSOR_CP/I37
+SENSOR_CN/I38
+SENSOR_VN/I39
+VDET_1/I34
+LNA_IN
+32K_XP/IO32
+U0TXD
+GPIO19
+GPIO22
+U0RXD
+GPIO21
+MTMS/IO14
+GPIO20
+32K_XN/IO33
+GPIO25
+GPIO27
+GPIO26
+MTDI/IO12
+MTCK/IO13
+MTDO/IO15
+GPIO0
+GPIO2
+GPIO4
+GPIO16
+SD_DATA_0/IO7
+SD_DATA_1/IO8
+SD_CLK/IO6
+SD_DATA_3/IO10
+SD_CMD/IO11
+SD_DATA_2/IO9
+GPIO18
+GPIO5
+GPIO23
+GPIO17
+SD_DATA_2/IO9
+SD_DATA_3/IO10
+GPIO18
+GPIO17
+GPIO16
+GPIO23
+VDDA2
+GND
+VDDA
+VDD33
+GND
+GND
+VDD_SDIO
+VDD3P3_RTC
+GND
+GND
+GND
+GND
+GND
+GND
+VDD33_CPU
+GND
+GND
+GND
+GND
+GND
+GND
+GND
+VDDA1
+GND
+GND
+GND
+VDD_SDIO
+GND
+VDD_SDIO
+VDD_SDIO
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+<Doc>
+xxx
+A3
+2
+2
+Tuesday, May 12, 2020
+1.0
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+<Doc>
+xxx
+A3
+2
+2
+Tuesday, May 12, 2020
+1.0
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+<Doc>
+xxx
+A3
+2
+2
+Tuesday, May 12, 2020
+1.0
+L4
+1.8nH
+R1
+20K
+U4
+PSRAM
+CS#
+1
+SO/SIO1
+2
+SIO2
+3
+VSS
+4
+SI/SIO0
+5
+SCLK
+6
+SIO3
+7
+VDD
+8
+C6
+10nF
+C20
+1uF
+C15
+1.2pF
+C1
+18pF
+C3
+100pF
+C9
+0.1uF
+R9
+NC
+C18
+0.1uF
+C11
+0.1uF
+D1
+NC
+R17
+10K
+C5
+3.3nF
+C4
+0.1uF
+C13
+NC
+L5
+2.0nH
+R14
+51R
+C19
+0.1uF
+C14
+1.5pF
+R15
+510R
+C12
+0.1uF
+C10
+0.1uF
+U2
+ESP32
+VDDA
+1
+LNA_IN
+2
+VDD3P3
+3
+VDD3P3
+4
+SENSOR_VP
+5
+SENSOR_CAPP
+6
+SENSOR_CAPN
+7
+SENSOR_VN
+8
+CHIP_PU
+9
+VDET_1
+10
+VDET_2
+11
+32K_XP
+12
+32K_XN
+13
+GPIO25
+14
+GPIO26
+15
+GPIO27
+16
+MTMS
+17
+MTDI
+18
+VDD3P3_RTC
+19
+MTCK
+20
+MTDO
+21
+GPIO2
+22
+GPIO0
+23
+GPIO4
+24
+VDD_SDIO
+26
+GPIO16
+25
+GPIO17
+27
+SD_DATA_2
+28
+SD_DATA_3
+29
+SD_CMD
+30
+SD_CLK
+31
+SD_DATA_0
+32
+GND
+49
+SD_DATA_1
+33
+GPIO5
+34
+GPIO18
+35
+GPIO19
+38
+CAP2
+47
+VDDA
+43
+XTAL_N
+44
+XTAL_P
+45
+GPIO23
+36
+U0TXD
+41
+GPIO22
+39
+GPIO21
+42
+VDD3P3_CPU
+37
+CAP1
+48
+VDDA
+46
+U0RXD
+40
+GPIO20
+50
+C2
+18pF
+U1
+40MHz+/-10ppm
+XIN
+1
+GND
+2
+XOUT
+3
+GND
+4
+U3
+FLASH
+/CS
+1
+DO
+2
+/WP
+3
+GND
+4
+DI
+5
+CLK
+6
+/HOLD
+7
+VCC
+8
+๭ 9: ESP32-PICO-V3-02 ჰ৘๭
+࠯49
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 50---
+8ჰ৘๭8ჰ৘๭
+܂ESP32-PICO໊ο୦aJT AG१aUARTਫ਼๭b
+5
+5
+4
+4
+3
+3
+2
+2
+1
+1
+D
+D
+C
+C
+B
+B
+A
+A
+ESP32-PICO-D4
+SD1
+SD0
+CLK
+CMD
+SD3
+IO17
+IO16
+Flash(3.3V)
+SI
+WP
+CLK
+HOLD
+SO
+FLASH_CS
+pSRAM(3.3V)
+SIO0
+SIO2
+SIO3
+SIO1
+PSRAM_CS
+-
+SCLK
+Reset Button
+(Internal)Signal
+(External) Signal
+-
+SPI/QPI
+Module Pin
+Interface Signal
+SI/SIO[0]
+WP/SIO[2]
+Clock
+HOLD/SIO[3]
+pSRAM Chip Select
+Flash Chip Select
+SO/SIO[1]
+PSRAM_CS
+ANT1
+EN
+IO35
+IO34
+IO32
+U0RXD
+IO22
+IO21
+IO33
+IO25
+FLASH_CS
+U0TXD
+LAN_IN
+SENSOR_VP
+SENSOR_VN
+IO26
+IO27
+IO14
+IO12
+IO13
+IO15
+IO2
+IO0
+IO4
+SIO1
+IO9
+PSRAM_CS
+SIO3
+SCLK
+SIO2
+SIO0
+IO5
+IO19
+IO18
+IO23
+SIO1
+SIO2
+SIO0
+SCLK
+SIO3
+EN
+SENSOR_CAPP
+SENSOR_CAPN
+GND
+VDD_SDIO
+GND
+GND
+GND
+GND
+VDD33
+GND
+VDD33
+GND
+GND
+VDD_SDIO
+GND
+VDD33
+GND
+GND
+VDD33
+GND
+VDD33
+C4
+TBD
+R3
+0R(1%)
+U2
+pSRAM
+CS#
+1
+SO/SIO1
+2
+SIO2
+3
+VSS
+4
+SI/SIO0
+5
+SCLK
+6
+SIO3
+7
+VDD
+8
+C3
+TBD
+C2
+0.1uF/6.3V(10%)
+R2
+TBD
+JP2
+UART
+1
+1
+2
+2
+3
+3
+4
+4
+C1
+10uF/6.3V(10%)
+U1
+ESP32-PICO-D4
+VDDA
+1
+LNA_IN
+2
+VDDA3P3
+3
+VDDA3P3
+4
+SENSOR_VP
+5
+SENSOR_CAPP
+6
+SENSOR_CAPN
+7
+SENSOR_VN
+8
+EN
+9
+IO34
+10
+IO35
+11
+IO32
+12
+IO33
+13
+IO25
+14
+IO26
+15
+IO27
+16
+IO14
+17
+IO12
+18
+VDD3P3_RTC
+19
+IO13
+20
+IO15
+21
+IO2
+22
+IO0
+23
+IO4
+24
+VDD_SDIO
+26
+IO16
+25
+IO17
+27
+SD2
+28
+SD3
+29
+CMD
+30
+CLK
+31
+SD0
+32
+GND
+49
+SD1
+33
+IO5
+34
+IO18
+35
+IO19
+38
+CAP2_NC
+47
+VDDA
+43
+XTAL_N_NC
+44
+XTAL_P_NC
+45
+IO23
+36
+U0TXD
+41
+IO22
+39
+IO21
+42
+VDD3P3_CPU
+37
+CAP1_NC
+48
+VDDA
+46
+U0RXD
+40
+JP3
+JTAG
+1
+1
+2
+2
+3
+3
+4
+4
+C5
+0.1uF/6.3V(10%)
+ANT
+1
+2
+JP1
+Boot Option
+1
+1
+2
+2
+SW1
+L1
+TBD
+C6
+TBD
+๭ 10: ESP32-PICO-D4ჰ৘๭
+࠯50
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 51---
+8ჰ৘๭
+๭ 11: ESP32-PICO-V3ჰ৘๭
+࠯51
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 52---
+8ჰ৘๭
+5
+5
+4
+4
+3
+3
+2
+2
+1
+1
+D
+D
+C
+C
+B
+B
+A
+A
+RESET BUTTON
+Note: SD2/ IO9, SD3/ IO10, CLK/IO6 and CMD/IO11 are used for intergrated external flash or
+PSRAM and they cannot be used for other functions.  The operating voltage of intergrated
+external flash and PSRAM is 3.3V. Therefore, the strapping pin MTDI/IO12 should hold bit "0"
+during module power-on reset.
+EN
+U0RXD
+U0TXD
+LAN_IN
+IO4
+IO0
+IO19
+IO22
+ANT
+IO5
+I34
+I35
+IO32
+IO33
+IO25
+IO26
+IO27
+IO14
+IO12
+IO20
+IO21
+IO13
+IO2
+IO15
+I39
+IO7
+IO8
+I38
+I37
+I36
+EN
+GND
+VDD33
+GND
+GND
+GND
+VDD33
+VDD33
+GND
+GND
+GND
+VDD33
+GND
+GND
+VDD33
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+XXXX
+V1.0
+XXXXXX
+B
+4
+4
+Thursday, April 30, 2020
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+XXXX
+V1.0
+XXXXXX
+B
+4
+4
+Thursday, April 30, 2020
+Title
+Size
+Document Number
+Rev
+Date:
+Sheet
+o f
+XXXX
+V1.0
+XXXXXX
+B
+4
+4
+Thursday, April 30, 2020
+J3
+BOOT OPTION
+1
+2
+C4
+TBD
+J2
+JTAG
+1
+2
+3
+4
+C3
+TBD
+C2
+0.1uF
+C5
+TBD
+C1
+10uF
+ANT1
+1
+2
+J1
+UART
+1
+2
+3
+4
+SW1
+1
+1
+2
+2
+U1
+ESP32-PICO-V3-02
+VDDA
+1
+LNA_IN
+2
+VDDA3P3
+3
+VDDA3P3
+4
+SENSOR_VP/I36
+5
+SENSOR_CAPP/I37
+6
+SENSOR_CAPN/I38
+7
+SENSOR_VN/I39
+8
+EN
+9
+VDET_1/I34
+10
+VDET_2/I35
+11
+32K_XP/IO32
+12
+32K_XN/IO33
+13
+IO25
+14
+IO26
+15
+IO27
+16
+MTMS/IO14
+17
+MTDI/IO12
+18
+VDD3P3_RTC
+19
+MTCK/IO13
+20
+MTDO/IO15
+21
+IO2
+22
+IO0
+23
+IO4
+24
+VDD_SDIO
+26
+NC
+25
+IO20
+27
+SD2/IO9
+28
+SD3/IO10
+29
+CMD/IO11
+30
+CLK/IO6
+31
+SD0/IO7
+32
+GND
+49
+SD1/IO8
+33
+IO5
+34
+NC
+35
+IO19
+38
+NC
+47
+VDDA
+43
+NC
+44
+NC
+45
+NC
+36
+U0TXD/IO1
+41
+IO22
+39
+IO21
+42
+VDD3P3_CPU
+37
+NC
+48
+VDDA
+46
+U0RXD/IO3
+40
+R1
+TBD
+R2
+0R
+L1
+TBD
+๭ 12: ESP32-PICO-V3-02ჰ৘๭
+࠯52
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 53---
+8ჰ৘๭ඪૼğ
+ᆞӈđENࡆRCਫ਼bRCၰູ R = 10 k ΩđC = 1 µFऌ ESP32-PICO໊ൈ྽
+໊ൈ྽๭ॖҕॉ uESP32඀v >ࢫ৘b
+࠯53
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 54---
+9ል9ል
+•ྐ༏đ౨ҕᄇ uESP32 ଆቆЇልྐ༏vb
+•Ֆ Pin 1ࢫ2.1 ESP32-PICO-D4b
+๭ 13: ESP32-PICO-D4ል
+࠯54
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 55---
+9ል
+๭ 14: ESP32-PICO-V3ል
+࠯55
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 56---
+9ል
+TECHNOLOGY SPECIFICATION[技术要求]1.BAN TO USE THE LEVEL 1 ENVIRONMENT-RELATED SUBSTANCES OF JCET PRESCRIBING；  [禁止使用长电科技规定的一级环境管理物质；]
+symbolDimension in mmDimension in inchMINNOMMAXMINNOMMAXA1.0101.1101.2100.0400.0440.048c0.2200.2600.3000.0090.0100.012D6.9007.0007.1000.2720.2760.280E6.9007.0007.1000.2720.2760.280D14.8504.9505.0500.1910.1950.199E14.8504.9505.0500.1910.1950.199H---0.300------0.012---H1---0.300------0.012---L0.3250.4000.4750.0130.0160.019L10.0000.0750.1500.0000.0030.006L20.9501.0251.1000.0370.0400.043L30.9501.0251.1000.0370.0400.043e---0.500------0.020---b0.2000.2500.3000.0080.0100.012aaa0.1000.004bbb0.1500.006ccc0.1000.004ddd0.0500.002eee0.1500.006
+A D 2XaaaCPIN #1CORNER
+E
+B
+aaaC2X 2425
+3637 481
+1213
+D1eeeCABH PIN #1
+L2
+H1E1eeeCAB
+L3 48×bbbbCABdddCe
+48×L4×L1
+CAVITYcccC SEATING PLANECSide View
+cA
+Top ViewBottom View
+APPROVE
+CHECKDESIGNAPPROVEPROCESSSTAND.
+DRAWING NO.REV.
+DIMENSION AND TOLERANCESSCALE
+PACKAGE OUTLINE DRAWING[产品外形图]
+ 
+PAGEASME Y14.5M
+TITLE: DESIGN
+JCETPROJECTION
+A3SIZEMM
+JCET
+SIGNATURE AREA
+长 电 科 技  CHANGJIANG  ELEC. TECH.
+UNIT
+Yan Chen 2020.04.14Hongye Fei 2020.04.14Jie Cheng 2020.04.14
+LGA-(7×7)-48(P0.50  T1.21)GGP3.508.3021WXPO-DA-770-0048-05-00A00
+10:11  OF  1
+๭ 15: ESP32-PICO-V3-02ል
+࠯56
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 57---
+10 PCBል๭ྙ
+10 PCBል๭ྙ
+ଢ଼ҕॉğ
+•ࡩPCBል๭đѓႵ PCB๭ 16 ESP32-PICO PCBል๭ྙb
+•ࡩPCBđႨႿҩਈ๭ 16Ԅժbଢ଼ॖႨ Autodesk Viewer Ұु
+ESP32-PICO-D4aESP32-PICO-V3aESP2-PICO-V3-02b
+6.732.104.004.50
+2.104.004.506.73
+0.50
+0.50
+GND Via Ø0.25
+0.68
+0.25
+C0.5
+R0.05
+CopperSolder mask openingViaUnit: mmTolerance: +/- 0.05 mmNotes:1.It is recommended to use copper-defined pad for Pin 1 to Pin 48 andsolder-mask-defined pad for Pin 49 (thermal pad).2.This drawing is subject to change without notice.
+0.78
+0.35
+0.250.68Details of recommended copper-defined pad.
+11325 12
+24
+36
+48
+37
+49
+๭ 16: ESP32-PICO PCBል๭ྙ
+࠯57
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 58---
+12׮
+11 ESP32-PICO PCB ଆϱ
+6.052.403.90
+6.05
+7.71
+7.71
+1.800.30
+0.301.802.403.90
+7.00
+7.00
+CopperPaste mask openingRecommended via drill size: 0.25 mmUnit: mmTolerance: +/- 0.05 mm
+Notes:1.It is recommended to use a stencil of 80 umthickness.2.This drawing is subject to change withoutnotice.
+๭ 17: ESP32-PICO PCB ଆϱ
+12׮
+ॖିაӁ௖ଽ҆
+ᅰമᇀാਲđ߄b
+࠯58
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 59---
+13 థ၍ᆷଲ
+13 థ၍ᆷଲ
+֥ࣸࢠESP32-PICO֥ESP32-PICOҵၳླေᇿၩb
+13. 1 Ֆ ESP32-PICO-D4֞ESP32-PICO-V3
+ESP32-PICO-D4 ൞ ESP32-PICO၂ॻӁ௖đҐႨ ESP32 v1.0ࠇv1.1 ྉோϱЧbESP32-PICO-V3 ᄵҐ
+ྉோϱЧčv3.0ࠇv3.1ܱESP32 v3.0ҵၳđ౨ҕᄇuESP32
+ྉோϱЧ v3.0 ൐Ⴈᆷଲvb
+ESP32-PICO-D4 ა ESP32-PICO-V3٤1:1ࢫ2.4
+ESP32-PICOಸྟb
+ESP32-PICO-D4ބESP32-PICO-V3ልଽ flashbESP32-PICO-D4ຓ҆ PSRAMđ֌
+ESP32-PICO-V3ຓ҆ PSRAMb
+Ֆ ESP32-PICO-D4֞ࠩESP32-PICO-V3ྛ EMCބRF ྟିҩ൫b
+13.2 Ֆ ESP32-PICO-V3֞ESP32-PICO-V3-02
+ESP32-PICO-V3-02 ൞ ESP32-PICO-V3ϱbESP32-PICO-V3-02ልଽ flashބPSRAMط
+ESP32-PICO-V3Ⴕ flashຓ҆ PSRAMb
+ESP32-PICO-V3-02 ა ESP32-PICO-V3ି
+ࢫ2.4 ESP32-PICOಸྟb
+Ֆ ESP32-PICO-V3֞ࠩESP32-PICO-V3-02ྛ EMCބRF ྟିҩ൫b
+13.3ࢲ
+ሸഈ෮ඍđᄝథ၍ ESP32-PICO಩
+໙ีđ౨৳༢ඌᆦӻb
+࠯59
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 60---
+ሧჷ
+ሧჷ
+֖
+•uESP32඀v –܂ESP32b
+• uESP32ඌҕॉ൭Ҩv –܂ESP32བྷ༥൐Ⴈඪૼb
+• uESP32ᆷଲv –Ⴟ ESP32b
+• uESP32v –Ⴟ ESP32σb
+• uESP32 ༢ਙྉோा༂іv – ૭ඍ ESP32ၘᆩհ༂b
+• ᆣ඀
+https:/ / espressif .com/zh-hans/support/ documents/ certificates
+• ESP32 Ӂ௖/๙ᆩ (PCN)
+https:/ / espressif .com/zh-hans/support/ documents/pcns
+• ESP32ۡ܄– νಆabugྐ༏
+https:/ / espressif .com/zh-hans/support/ documents/advisories
+•ᄇ๙ᆩ
+https:/ / espressif .com/zh-hans/support/ download/ documents
+ᆀഠ౵
+• uESP32 ESP-IDF щӱᆷଲv – ESP-IDFᇏྏb
+• ESP-IDFࠣGitHubࡏ
+https:/ / github.com/ espressif
+• ESP32 ંฆ –ӱഽ (E2E)b
+https:/ / esp32.com/
+• The ESP Journal –ቔෛгb
+https:/ /blog.espressif .com/
+• SDKဆൕaAppऎaA T༯ᄛሧჷ
+https:/ / espressif .com/zh-hans/support/ download/sdks-demos
+Ӂ௖
+• ESP32 ༢ਙྉோ – ESP32 ಆ༢ਙྉோb
+https:/ / espressif .com/zh-hans/products/socs?id=ESP32
+• ESP32 ༢ਙଆቆ – ESP32 ಆ༢ਙଆቆb
+https:/ / espressif .com/zh-hans/products/modules?id=ESP32
+• ESP32ϰ – ESP32ϰb
+https:/ / espressif .com/zh-hans/products/ devkits?id=ESP32
+• ESP Product SelectorऎĎ–Ӂ௖b
+https:/ /products.espressif .com/#/product-selector?language=zh
+৳༢໡ૌ
+•ਫ਼ჰ৘๭ & PCBၰ
+https:/ / espressif .com/zh-hans/ contact-us/sales-questions
+࠯60
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 61---
+৥ൎ
+৥ൎ
+ರ௹ ϱЧ҃ඪૼ
+2026-07 -03 v1.2
+• і 2 & і 4ࡆNCඪૼ
+•ྍ๭ 5 Strappingൈ྽ҕඔ๭
+• і 18గหྟ (3.3 V , 25 °C)ğྍᄹ VIH _nRST
+•ࢫ7 ჰ৘๭ྍ૭ඍ
+2025-01-17 v1.1
+•іඍğ
+–ࢫหྟ
+–ࢫ2࢖ܵ
+–ࢫ3஥ᇂཛčᄻႨ଀oStrappingp Ď
+–ࢫ4 ຓഡ
+• ྩᆞі 7Ⴟ GPIO11г༂
+• ѓᇿ ESP32-PICO-D4ູ࠹NRND)
+2023-12-5 v1.0
+֥׿ESP32-PICO໓
+Їওğ
+•ࢫ2.4 ESP32-PICOಸྟ
+•ࢫ12׮
+•ࢫ13 థ၍ᆷଲ
+ঌb
+࠯61
+࡮
+ESP32-PICO඀ v1.2
+
+---PAGE 62---
+ۡ܄
+֥URLđඖ҂ਸ਼ྛ๙ᆩb
+Ќᆣb
+ဢ
+Ќᆣb
+֖
+൞πൕྸॖb
+Wi-Fi݂Wi-Fi ৳ૐ෮Ⴕbড࿩ѓᆽ൞ Bluetooth SIGᇿҨഅѓb
+ҍӁđหՎലૼb
+݂© 2026ඳbЌ਽෮Ⴕಃ০b
+www.espressif .com

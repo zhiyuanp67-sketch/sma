@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity_wall_slider_v1: moving wall slider with bottom guide feet, M3 locking holes, drawer window at Z=26, and fine-adjustment axis hole."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_slider_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

@@ -1,0 +1,14 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate the central SMA rail-base module: 160 x 60 x 18 mm."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "central_module_160x60_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}
+

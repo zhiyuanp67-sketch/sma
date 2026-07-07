@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity_wall_base_v3: 120 mm activity wall base only with bottom female pocket, M4 holes, M3 coarse slots, nut rails, windows, and chamfers."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_base_v3",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

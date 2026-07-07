@@ -1,0 +1,17 @@
+Antagonistic SMA physics-informed MLP result
+csv: C:\Users\21132\Documents\AGENTS。md\sma_pinn\data\sim_antagonistic_sma.csv
+samples: 4500
+window: 20
+RMSE/mm: 0.149293
+MAE/mm: 0.121171
+R2: 0.946394
+
+Physics diagnostics:
+data_rmse_mm: 0.149293
+force_proxy_residual: 1.996712
+smooth_residual: 0.018757
+
+Outputs:
+C:\Users\21132\Documents\AGENTS。md\sma_pinn\outputs\prediction_plot.png
+C:\Users\21132\Documents\AGENTS。md\sma_pinn\outputs\training_curve.png
+C:\Users\21132\Documents\AGENTS。md\sma_pinn\outputs\sma_physics_informed_mlp.pkl

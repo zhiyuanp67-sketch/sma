@@ -1,0 +1,14 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate independent moving slider shell for VR1-50-13Z upper moving rails."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "moving_slider_shell_v1",
+  "version": "1.0.0",
+  "runOnStartup": false
+}
+

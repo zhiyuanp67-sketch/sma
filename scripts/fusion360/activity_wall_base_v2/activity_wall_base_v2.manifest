@@ -1,0 +1,13 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "author": "Codex",
+  "description": {
+    "": "Generate activity_wall_base_v2: base only, front connection ear, M3 coarse slots, and bottom nut rails."
+  },
+  "supportedOS": "windows|mac",
+  "editEnabled": true,
+  "id": "activity_wall_base_v2",
+  "version": "1.0.0",
+  "runOnStartup": false
+}

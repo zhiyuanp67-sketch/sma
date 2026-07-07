@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1180" viewBox="0 0 1800 1180">
+  <defs>
+    <style>
+      .bg { fill: #f7f8fb; }
+      .title { font: 700 42px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #172033; }
+      .subtitle { font: 22px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #4b5568; }
+      .h { font: 700 26px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #172033; }
+      .t { font: 20px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #1f2937; }
+      .s { font: 17px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #374151; }
+      .tiny { font: 15px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #4b5568; }
+      .box { fill: #ffffff; stroke: #cfd7e6; stroke-width: 2.2; rx: 18; }
+      .blue { fill: #eaf3ff; stroke: #5b9dff; }
+      .green { fill: #ebfff2; stroke: #40b66b; }
+      .orange { fill: #fff5e6; stroke: #f2a23a; }
+      .purple { fill: #f4eeff; stroke: #8b63e6; }
+      .red { fill: #fff0f0; stroke: #e25656; }
+      .gray { fill: #f3f5f8; stroke: #a7b0c0; }
+      .dark { fill: #172033; }
+      .line { stroke: #304156; stroke-width: 3.2; fill: none; marker-end: url(#arrow); }
+      .line2 { stroke: #5b9dff; stroke-width: 3.2; fill: none; marker-end: url(#arrowBlue); }
+      .phys { stroke: #e25656; stroke-width: 3; stroke-dasharray: 9 7; fill: none; marker-end: url(#arrowRed); }
+      .feedback { stroke: #40b66b; stroke-width: 3; stroke-dasharray: 8 6; fill: none; marker-end: url(#arrowGreen); }
+      .thin { stroke-width: 2.2; }
+      .node { fill: #172033; stroke: #ffffff; stroke-width: 2; }
+      .loss { font: 700 21px "Microsoft YaHei", "SimHei", Arial, sans-serif; fill: #b91c1c; }
+      .math { font: 18px "Times New Roman", serif; fill: #202938; }
+    </style>
+    <marker id="arrow" markerWidth="11" markerHeight="11" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#304156"/>
+    </marker>
+    <marker id="arrowBlue" markerWidth="11" markerHeight="11" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#5b9dff"/>
+    </marker>
+    <marker id="arrowRed" markerWidth="11" markerHeight="11" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#e25656"/>
+    </marker>
+    <marker id="arrowGreen" markerWidth="11" markerHeight="11" refX="9" refY="3.5" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L0,7 L10,3.5 z" fill="#40b66b"/>
+    </marker>
+  </defs>
+
+  <rect class="bg" x="0" y="0" width="1800" height="1180"/>
+  <text class="title" x="70" y="70">拮抗式 SMA 实验平台的物理启发神经网络 / PINN 框架</text>
+  <text class="subtitle" x="72" y="112">目标：融合实验传感数据与 SMA 热-电-力学约束，实现位移预测、状态估计和闭环控制</text>
+
+  <!-- Experimental system -->
+  <rect class="box blue" x="70" y="165" width="360" height="260"/>
+  <text class="h" x="100" y="205">实验平台输入</text>
+  <text class="t" x="105" y="250">u_L(t)：左 SMA PWM / 功率</text>
+  <text class="t" x="105" y="285">u_R(t)：右 SMA PWM / 功率</text>
+  <text class="t" x="105" y="320">V_s(t)：驱动电压 VCC2</text>
+  <text class="t" x="105" y="355">t：时间 / 采样序列</text>
+  <text class="tiny" x="105" y="392">输入来自 ESP32 控制板与双路 MOSFET 驱动</text>
+
+  <rect class="box green" x="70" y="465" width="360" height="295"/>
+  <text class="h" x="100" y="505">实验测量数据</text>
+  <text class="t" x="105" y="550">I_L(t), I_R(t)：双丝电流</text>
+  <text class="t" x="105" y="585">R_L(t), R_R(t)：双丝电阻</text>
+  <text class="t" x="105" y="620">x(t)：磁栅尺位移</text>
+  <text class="t" x="105" y="655">可选：环境温度 / 负载力</text>
+  <text class="tiny" x="105" y="700">电阻由 V/I 计算，可作为 SMA 相变状态代理量</text>
+
+  <rect class="box gray" x="70" y="805" width="360" height="215"/>
+  <text class="h" x="100" y="845">数据预处理</text>
+  <text class="t" x="105" y="890">同步采样与时间对齐</text>
+  <text class="t" x="105" y="925">低通滤波 / 去异常值</text>
+  <text class="t" x="105" y="960">归一化与滑动窗口</text>
+  <text class="tiny" x="105" y="995">构造输入序列 z(t-k:t)</text>
+
+  <!-- Network core -->
+  <rect class="box purple" x="555" y="165" width="510" height="855"/>
+  <text class="h" x="590" y="210">PINN / 物理启发网络主体</text>
+
+  <rect class="box" x="610" y="250" width="400" height="115"/>
+  <text class="t" x="650" y="292">特征编码层</text>
+  <text class="s" x="650" y="325">输入：[u_L, u_R, I_L, I_R, R_L, R_R, x, t]</text>
+
+  <rect class="box" x="610" y="405" width="400" height="135"/>
+  <text class="t" x="650" y="447">时序状态网络</text>
+  <text class="s" x="650" y="480">MLP / GRU / TCN 均可</text>
+  <text class="s" x="650" y="510">学习滞后、冷却、双丝耦合与记忆效应</text>
+
+  <rect class="box" x="610" y="585" width="400" height="180"/>
+  <text class="t" x="650" y="626">隐含物理状态估计</text>
+  <text class="s" x="650" y="662">T_L(t), T_R(t)：等效温度</text>
+  <text class="s" x="650" y="695">ξ_L(t), ξ_R(t)：马氏体相分数/状态变量</text>
+  <text class="s" x="650" y="728">F_L(t), F_R(t)：双丝收缩力</text>
+
+  <rect class="box" x="610" y="810" width="400" height="150"/>
+  <text class="t" x="650" y="852">输出层</text>
+  <text class="s" x="650" y="887">预测位移：x̂(t+1) 或 x̂(t)</text>
+  <text class="s" x="650" y="920">预测状态：R̂, Î, T̂, F̂</text>
+
+  <!-- Physics constraints -->
+  <rect class="box red" x="1160" y="165" width="555" height="545"/>
+  <text class="h" x="1195" y="210">物理约束 / Physics Loss</text>
+
+  <rect class="box" x="1205" y="245" width="465" height="95"/>
+  <text class="loss" x="1232" y="282">1. 电热约束</text>
+  <text class="math" x="1232" y="315">C·dT/dt = I²R - hA(T - Tₐ)</text>
+
+  <rect class="box" x="1205" y="365" width="465" height="95"/>
+  <text class="loss" x="1232" y="402">2. 电阻-相变约束</text>
+  <text class="math" x="1232" y="435">R = f(T, ξ),  ξ̇ = g(T, stress)</text>
+
+  <rect class="box" x="1205" y="485" width="465" height="95"/>
+  <text class="loss" x="1232" y="522">3. 拮抗力平衡约束</text>
+  <text class="math" x="1232" y="555">m·ẍ + c·ẋ + kx = F_L - F_R - F_load</text>
+
+  <rect class="box" x="1205" y="605" width="465" height="75"/>
+  <text class="loss" x="1232" y="643">4. 边界与安全约束</text>
+  <text class="s" x="1232" y="666">温度、电流、位移行程、零位对称性</text>
+
+  <rect class="box orange" x="1160" y="760" width="555" height="260"/>
+  <text class="h" x="1195" y="805">总损失函数</text>
+  <text class="math" x="1210" y="852">L = L_data + λ₁L_thermal + λ₂L_resistance</text>
+  <text class="math" x="1260" y="892">+ λ₃L_force + λ₄L_boundary + λ₅L_smooth</text>
+  <text class="s" x="1210" y="942">其中 L_data 对应磁栅尺位移、电流、电阻实测数据；</text>
+  <text class="s" x="1210" y="975">物理项约束网络不能只“拟合曲线”，还要满足 SMA 机理。</text>
+
+  <!-- Outputs and control -->
+  <rect class="box green" x="555" y="1060" width="510" height="85"/>
+  <text class="h" x="590" y="1112">训练结果：双丝 SMA 状态估计器 + 位移预测模型</text>
+
+  <rect class="box blue" x="1160" y="1060" width="555" height="85"/>
+  <text class="h" x="1195" y="1112">闭环控制：x_target - x̂ → PWM_L / PWM_R 更新</text>
+
+  <!-- Flow arrows -->
+  <path class="line" d="M430 290 C485 290 500 300 555 300"/>
+  <path class="line" d="M430 610 C485 610 500 610 555 610"/>
+  <path class="line" d="M250 760 C250 785 250 785 250 805"/>
+  <path class="line2" d="M810 365 L810 405"/>
+  <path class="line2" d="M810 540 L810 585"/>
+  <path class="line2" d="M810 765 L810 810"/>
+  <path class="phys" d="M1010 675 C1085 670 1100 620 1160 600"/>
+  <path class="phys" d="M1010 675 C1085 680 1100 820 1160 850"/>
+  <path class="line" d="M810 960 L810 1060"/>
+  <path class="line" d="M1065 1102 L1160 1102"/>
+  <path class="feedback" d="M1435 1060 C1435 1035 1735 1035 1735 640 C1735 210 1460 120 1065 280"/>
+
+  <!-- Antagonistic actuator sketch -->
+  <rect class="box orange" x="1160" y="55" width="555" height="70"/>
+  <text class="t" x="1200" y="98">机械对象：左 SMA 收缩 ← 中央滑块 → 右 SMA 收缩</text>
+
+  <!-- Legend -->
+  <rect class="box" x="70" y="1050" width="360" height="95"/>
+  <text class="s" x="100" y="1088">论文表达建议：</text>
+  <text class="tiny" x="100" y="1118">“数据驱动网络 + 物理残差约束 + 拮抗结构力平衡”</text>
+</svg>
