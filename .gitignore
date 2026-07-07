@@ -4,4 +4,6 @@ ppt_extract/
 ppt2_extract/
 ppt3_extract/
 
+__pycache__/
+*.py[cod]
 *.log

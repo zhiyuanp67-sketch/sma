@@ -1,37 +1,28 @@
-# 拮抗式 SMA 物理启发神经网络初版
+# SMA PINN / 物理启发神经网络建模
 
-这个目录是你的拮抗式 SMA 平台的网络建模初版代码。当前版本不依赖 PyTorch，使用本机已有的 `numpy / scikit-learn / matplotlib`，可以先在 VSCode 里跑通完整流程。
+这个目录用于保存 SMA 拮抗式驱动平台的仿真数据、训练代码和输出结果。
 
-## 1. 文件说明
+目前版本先使用 `numpy`、`scikit-learn` 和 `matplotlib` 跑通完整流程，方便新手先理解“数据 -> 训练 -> 结果图”的过程。
 
-- `simulate_data.py`  
-  生成一份模拟的双丝拮抗 SMA 实验数据，用来先测试网络流程。
-
-- `train_physics_informed_mlp.py`  
-  训练物理启发 MLP 网络，输入包括 PWM、电流、电阻、焦耳热、左右功率差等特征，输出下一时刻位移。
-
-- `data/sim_antagonistic_sma.csv`  
-  模拟数据输出位置。
-
-- `outputs/`  
-  训练曲线、预测曲线、模型文件输出位置。
-
-## 2. 先在 VSCode 终端运行
-
-在 VSCode 里打开这个工作目录：
+## 文件说明
 
 ```text
-C:\Users\21132\Documents\AGENTS。md
+simulate_data.py                 生成一份模拟的双丝拮抗 SMA 数据
+train_physics_informed_mlp.py    训练物理启发 MLP 模型
+data/                            输入数据
+outputs/                         训练曲线、预测图、模型文件和残差结果
 ```
 
-然后运行：
+## 运行方法
+
+在项目根目录打开终端：
 
 ```bash
 python sma_pinn/simulate_data.py
 python sma_pinn/train_physics_informed_mlp.py
 ```
 
-如果成功，会生成：
+成功后会生成或更新：
 
 ```text
 sma_pinn/outputs/prediction_plot.png
@@ -40,9 +31,9 @@ sma_pinn/outputs/physics_residuals.txt
 sma_pinn/outputs/sma_physics_informed_mlp.pkl
 ```
 
-## 3. 后续替换真实实验数据
+## 数据格式
 
-真实 CSV 建议列名保持为：
+真实实验数据建议使用 CSV，并保持这些列名：
 
 ```text
 t,u_l,u_r,i_l,i_r,v_l,v_r,r_l,r_r,x
@@ -50,20 +41,27 @@ t,u_l,u_r,i_l,i_r,v_l,v_r,r_l,r_r,x
 
 含义：
 
-- `t`：时间，秒
-- `u_l`：左 SMA PWM，占空比 0~1
-- `u_r`：右 SMA PWM，占空比 0~1
-- `i_l`：左 SMA 电流，A
-- `i_r`：右 SMA 电流，A
-- `v_l`：左 SMA 电压，V
-- `v_r`：右 SMA 电压，V
-- `r_l`：左 SMA 电阻，Ohm
-- `r_r`：右 SMA 电阻，Ohm
-- `x`：磁栅尺位移，mm
+- `t`：时间，单位秒
+- `u_l`：左侧 SMA PWM 占空比，范围 0 到 1
+- `u_r`：右侧 SMA PWM 占空比，范围 0 到 1
+- `i_l`：左侧 SMA 电流，单位 A
+- `i_r`：右侧 SMA 电流，单位 A
+- `v_l`：左侧 SMA 电压，单位 V
+- `v_r`：右侧 SMA 电压，单位 V
+- `r_l`：左侧 SMA 电阻，单位 Ohm
+- `r_r`：右侧 SMA 电阻，单位 Ohm
+- `x`：滑块位移，建议单位 mm
 
-真实数据准备好后，把路径传给训练脚本：
+有真实数据后，可以这样训练：
 
 ```bash
 python sma_pinn/train_physics_informed_mlp.py --csv your_data.csv
 ```
 
+## 建议的研究记录方式
+
+每次训练后，记录三件事：
+
+- 数据来源：仿真数据还是真实实验数据
+- 主要参数：采样频率、PWM 范围、训练脚本版本
+- 结果位置：预测图、训练曲线、残差文件
